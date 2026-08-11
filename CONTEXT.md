@@ -17,7 +17,7 @@
 | **Deadline** | 23 Agustus 2026, 23:59 UTC |
 | **Peserta** | Solo � backend developer (PHP, Python, R, C++, MySQL) |
 | **Verdict Stage 1** | **GO** (Win Index ~18�28%) |
-| **Status** | Stage 2 � Build & Deploy (Day 2 selesai: parser + scanner + differ + CLI minimal) |
+| **Status** | Stage 2 — Build & Deploy (Day 10: docs + architecture) |
 
 ---
 
@@ -83,7 +83,14 @@ Approved Spec  ??compare???  Actual Code  ???  Drift Report
 |------|---------|---------|-----------|
 | Day 1 | 11 Agu | `engine/` init, `parser.py`, 10 unit tests | `pytest test_parser` ✅ |
 | Day 2 | 12 Agu | `scanner.py`, `differ.py`, `analyze.py`, `cli.py` (minimal), `naive-agent-repo`, `golden-report.json`, 22 tests | `specdrift analyze` → 61% fidelity ✅ |
-| Day 3 | 13 Agu | *next:* CLI polish, `--self`, coverage ≥80% | CLI end-to-end |
+| Day 3 | 13 Agu | CLI polish, `--self`, coverage ≥80% | CLI end-to-end ✅ |
+| Day 4 | 14 Agu | FastAPI `/analyze`, `/health`, deploy config | curl POST <500ms ✅ |
+| Day 5 | 15 Agu | Next.js demo panel, wire API, fidelity animation | Run SpecDrift live ✅ |
+| Day 6 | 16 Agu | Hero mesh, bento, Kiro timeline, impact, footer, responsive | Full page scroll ✅ |
+| Day 7 | 17 Agu | Three.js hero, Lenis scroll, crosshair, scan loader polish, API fallback | `npm run build` ✅ |
+| Day 8 | 18 Agu | E2E demo script, production check, 3 demo modes verified | `./scripts/demo.sh` ✅ |
+| Day 9 | 19 Agu | `.kiro/` complete, 14 Kiro screenshots, README workflow, dogfooding 100% | `analyze --self` ✅ |
+| Day 10 | 20 Agu | Architecture diagram, README polish, OpenAPI /docs, submission checklist | `./scripts/demo.sh` ✅ |
 
 ### Modul Engine (aktual)
 
@@ -93,9 +100,9 @@ Approved Spec  ??compare???  Actual Code  ???  Drift Report
 | Scanner | `engine/specdrift/scanner.py` | ✅ Day 2 |
 | Differ | `engine/specdrift/differ.py` | ✅ Day 2 |
 | Analyze | `engine/specdrift/analyze.py` | ✅ Day 2 |
-| CLI | `engine/specdrift/cli.py` | ⚠️ minimal (Day 2), polish Day 3 |
-| API | `api/` | ☐ Day 4 |
-| Web | `web/` | ☐ Day 5–7 |
+| CLI | `engine/specdrift/cli.py` | ✅ Day 3 |
+| API | `api/` | ✅ Day 4 |
+| Web | `web/` | ✅ Day 7 (Three.js + polish, deploy config) |
 
 ### Sample Demo (aktual)
 
@@ -198,7 +205,7 @@ cd web && npm run dev
 
 | Resource | URL |
 |----------|-----|
-| Live Demo | `[LIVE_URL]` |
+| Live Demo | https://web-flax-xi-10.vercel.app |
 | GitHub | https://github.com/adindamochamad/SpecDrift |
 | Demo Video | `[VIDEO_URL]` |
 | API | `[API_URL]` |
@@ -225,4 +232,4 @@ cd web && npm run dev
 
 ---
 
-*Terakhir diupdate: 12 Agustus 2026 (Day 2 EOD)*
+*Terakhir diupdate: 20 Agustus 2026 (Day 10 EOD)*

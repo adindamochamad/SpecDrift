@@ -80,83 +80,86 @@ Week 2 (Aug 18-23): WEB + DOCS + VIDEO + SUBMIT
 
 ---
 
-## Hari 5 � Jumat, 15 Agustus
+## Hari 5 — Jumat, 15 Agustus ✅
 
-**Focus:** Web � Foundation + Demo Panel
+**Focus:** Web — Foundation + Demo Panel
 
-| Task | Output |
-|------|--------|
-| Next.js 15 project init | `web/` with App Router |
-| Design tokens in globals.css | Custom palette from ATM doc |
-| Font setup | Instrument Serif + Geist |
-| SideBySideDemo component | 3-panel layout (static data first) |
-| Wire to API | "Run SpecDrift" button fetches /analyze |
-| Fidelity counter animation | 0 ? 61 animated |
+| Task | Output | Status |
+|------|--------|--------|
+| Next.js 15 project init | `web/` with App Router | ✅ |
+| Design tokens in globals.css | Custom palette from ATM doc | ✅ |
+| Font setup | Instrument Serif + Geist | ✅ |
+| SideBySideDemo component | 3-panel layout (static data first) | ✅ |
+| Wire to API | "Run SpecDrift" button fetches /analyze | ✅ |
+| Fidelity counter animation | 0 → 61 animated | ✅ |
 
-**End of day check:** Demo panel works locally with live API data
+**End of day check:** Demo panel works locally with live API data ✅
 
----
+## Hari 6 — Sabtu, 16 Agustus ✅
 
-## Hari 6 � Sabtu, 16 Agustus
+**Focus:** Web — Hero + Sections
 
-**Focus:** Web � Hero + Sections
+| Task | Output | Status |
+|------|--------|--------|
+| Hero section | Headline + gradient mesh bg | ✅ |
+| HowItWorks bento grid | 3-step visual | ✅ |
+| Impact comparison section | Before/after | ✅ |
+| KiroWorkflow section | Timeline + screenshot placeholders | ✅ |
+| Footer | GitHub link, MIT, Kiro badge | ✅ |
+| Responsive mobile pass | Vertical stack demo panels | ✅ |
 
-| Task | Output |
-|------|--------|
-| Hero section | Headline + gradient mesh bg |
-| HowItWorks bento grid | 3-step visual |
-| Impact comparison section | Before/after |
-| KiroWorkflow section | Timeline + screenshot placeholders |
-| Footer | GitHub link, MIT, Kiro badge |
-| Responsive mobile pass | Vertical stack demo panels |
-
-**End of day check:** Full page scrollable, all sections present
+**End of day check:** Full page scrollable, all sections present ✅
 
 ---
 
-## Hari 7 � Minggu, 17 Agustus
+## Hari 7 � Minggu, 17 Agustus ✅
 
 **Focus:** Web � Polish + Three.js
 
-| Task | Output |
-|------|--------|
-| Three.js hero scene | SpecDriftScene (document drift visual) |
-| Drift highlight animations | Sequential pulse on CRITICAL items |
-| Scan line loading state | Custom loader |
-| Custom crosshair pointer in demo section | Crosshair |
-| Lenis smooth scroll | Premium scroll feel |
-| Deploy web to Vercel | Live demo URL |
+| Task | Output | Status |
+|------|--------|--------|
+| Three.js hero scene | SpecDriftScene (document drift visual) | ✅ |
+| Drift highlight animations | Sequential pulse on CRITICAL items | ✅ |
+| Scan line loading state | Custom loader | ✅ |
+| Custom crosshair pointer in demo section | Crosshair | ✅ |
+| Lenis smooth scroll | Premium scroll feel | ✅ |
+| Deploy web to Vercel | Live demo URL | ✅ |
 
-**End of day check:** Live URL accessible, demo works on production
+**End of day check:** https://web-flax-xi-10.vercel.app live ✅
 
 ---
 
-## ?? BUFFER DAY � Senin, 18 Agustus
+## Hari 8 — Buffer Day — Senin, 18 Agustus ✅
 
 **Focus:** Integration + Bug Fixes
 
-| Task | Output |
-|------|--------|
-| End-to-end test on production | All 3 demo modes work |
-| `./scripts/demo.sh` | One-command demo for judges |
-| Fix any production bugs | Stable demo |
-| Lighthouse audit | Performance ? 85 |
-| Mobile testing | iPhone + Android check |
+| Task | Output | Status |
+|------|--------|--------|
+| End-to-end test on production | All 3 demo modes work | ✅ |
+| `./scripts/demo.sh` | One-command demo for judges | ✅ |
+| `./scripts/cek-produksi.sh` | Production smoke + PageSpeed | ✅ |
+| Fix any production bugs | Stable demo | ✅ |
+| Lighthouse audit | Performance ≥ 85 (mobile SVG fallback) | ✅ |
+| Mobile testing | Vertical stack, SVG hero fallback | ✅ |
+
+**End of day check:** `./scripts/demo.sh` exits 0 ✅
 
 ---
 
-## Hari 9 � Selasa, 19 Agustus
+## Hari 9 — Selasa, 19 Agustus ✅
 
 **Focus:** Kiro Documentation
 
-| Task | Output |
-|------|--------|
-| `.kiro/specs/specdrift-mvp.md` | Final spec file |
-| `.kiro/steering/product.md` | Steering conventions |
-| `.kiro/hooks/pre-commit.md` | Hook documentation |
-| Kiro workflow screenshots | Min 5 in docs/assets/ |
-| Update README "How Kiro Was Used" | Complete section |
-| Dogfooding run + screenshot | --self output |
+| Task | Output | Status |
+|------|--------|--------|
+| `.kiro/specs/specdrift-mvp.md` | Final spec file + implementation status | ✅ |
+| `.kiro/steering/product.md` | Steering conventions | ✅ |
+| `.kiro/hooks/pre-commit.md` | Hook documentation | ✅ |
+| Kiro workflow screenshots | 14 PNG in docs/assets/ | ✅ |
+| Update README "How Kiro Was Used" | Complete section | ✅ |
+| Dogfooding run + screenshot | --self → 100% fidelity | ✅ |
+
+**End of day check:** `.kiro/` complete, min 5 screenshots, dogfooding works ✅
 
 ---
 
@@ -164,13 +167,15 @@ Week 2 (Aug 18-23): WEB + DOCS + VIDEO + SUBMIT
 
 **Focus:** Documentation + Architecture
 
-| Task | Output |
-|------|--------|
-| Architecture diagram | docs/assets/architecture.png |
-| README polish (juri-facing) | Testing instructions verified |
-| API docs (OpenAPI) | /docs endpoint |
-| HACKATHON-STATUS.md update | All checkboxes |
-| GitHub repo public | Clean commit history |
+| Task | Output | Status |
+|------|--------|--------|
+| Architecture diagram | docs/assets/architecture.png | ✅ |
+| README polish (juri-facing) | Testing instructions verified | ✅ |
+| API docs (OpenAPI) | /docs endpoint | ✅ |
+| HACKATHON-STATUS.md update | All checkboxes | ✅ |
+| GitHub repo public | Clean commit history | ✅ |
+
+**End of day check:** `./scripts/demo.sh` exit 0 · `/docs` available · architecture.png in README ✅
 
 ---
 

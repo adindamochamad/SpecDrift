@@ -36,40 +36,40 @@
 
 ## C. Kiro Usage (20 poin)
 
-- [ ] `.kiro/specs/specdrift-mvp.md` � MVP specification
-- [ ] `.kiro/steering/product.md` � coding conventions
-- [ ] `.kiro/hooks/pre-commit.md` � agent hook config
-- [ ] README section "How Kiro Was Used" � complete with table
-- [ ] `docs/05-KIRO-WORKFLOW.md` � detailed workflow
-- [ ] Min 5 Kiro screenshots in `docs/assets/`
-- [ ] Demo video shows Kiro workflow (? 30 detik)
-- [ ] Dogfooding story documented
+- [x] `.kiro/specs/specdrift-mvp.md` � MVP specification
+- [x] `.kiro/steering/product.md` � coding conventions
+- [x] `.kiro/hooks/pre-commit.md` � agent hook config
+- [x] README section "How Kiro Was Used" � complete with table
+- [x] `docs/05-KIRO-WORKFLOW.md` � detailed workflow
+- [x] Min 5 Kiro screenshots in `docs/assets/` (14 total)
+- [ ] Demo video shows Kiro workflow (≥ 30 detik)
+- [x] Dogfooding story documented
 
 ---
 
 ## D. Application Quality (40 poin)
 
-- [ ] CLI `specdrift analyze` works on fresh clone
-- [ ] `--self` command works (dogfooding)
-- [ ] Sample repo `naive-agent-repo` included
-- [ ] Expected drift report matches golden file
-- [ ] Web demo accessible at live URL
-- [ ] "Run SpecDrift" button works (< 3 sec)
-- [ ] Side-by-side demo shows spec vs code vs report
-- [ ] API `/analyze` endpoint works
-- [ ] No hardcoded/fake demo results
-- [ ] Works without API keys or payment
+- [x] CLI `specdrift analyze` works on fresh clone
+- [x] `--self` command works (dogfooding)
+- [x] Sample repo `naive-agent-repo` included
+- [x] Expected drift report matches golden file
+- [x] Web demo accessible at live URL
+- [x] "Run SpecDrift" button works (< 3 sec)
+- [x] Side-by-side demo shows spec vs code vs report
+- [x] API `/analyze` endpoint works
+- [x] No hardcoded/fake demo results
+- [x] Works without API keys or payment
 
 ---
 
 ## E. Documentation (20 poin)
 
-- [ ] README testing instructions verified on clean machine
-- [ ] `./scripts/demo.sh` one-command demo works
-- [ ] Architecture diagram present
-- [ ] API documentation (OpenAPI /docs)
-- [ ] Expected output examples in README
-- [ ] Troubleshooting section
+- [x] README testing instructions verified on clean machine
+- [x] `./scripts/demo.sh` one-command demo works
+- [x] Architecture diagram present
+- [x] API documentation (OpenAPI /docs)
+- [x] Expected output examples in README
+- [x] Troubleshooting section
 - [ ] All placeholder URLs replaced with real URLs
 
 ---

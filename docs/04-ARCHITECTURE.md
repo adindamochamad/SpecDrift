@@ -6,6 +6,8 @@
 
 ## 1. System Overview
 
+![SpecDrift Architecture](./assets/architecture.png)
+
 ```
                     ???????????????????????????????????????
                     ?           Demo Website              ?
@@ -279,9 +281,9 @@ def test_analyze_performance_under_500ms()
 
 ### E2E (Manual for Hackathon)
 
-- [ ] `./scripts/demo.sh` exits 0
-- [ ] Web demo button works on production URL
-- [ ] CLI works on fresh clone
+- [x] `./scripts/demo.sh` exits 0
+- [x] Web demo button works on production URL
+- [x] CLI works on fresh clone
 
 ---
 

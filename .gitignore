@@ -35,9 +35,7 @@ out/
 *.key
 credentials.json
 
-# Build artifacts
-docs/assets/*.png
-!docs/assets/.gitkeep
+# Build artifacts (screenshot PNG di docs/assets/ di-commit untuk juri)
 
 # OS
 Thumbs.db

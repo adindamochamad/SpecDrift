@@ -3,7 +3,7 @@
 > [Ready, Spec, Ship Hackathon 2026](https://codingagents.fyi/hackathon/kiro/) � Deadline **23 Agustus 2026, 23:59 UTC**
 
 **Verdict Stage 1:** GO SpecDrift (Win Index ~18�28%)
-**Stage saat ini:** 2 — Build & Deploy (Day 4 API layer selesai, deploy config ready)
+**Stage saat ini:** 2 — Build & Deploy (Day 10 docs + architecture selesai)
 
 ---
 
@@ -11,7 +11,7 @@
 
 | Resource | URL |
 |----------|-----|
-| Live Demo | `[LIVE_URL]` |
+| Live Demo | https://web-flax-xi-10.vercel.app |
 | GitHub | https://github.com/adindamochamad/SpecDrift |
 | Demo Video | `[VIDEO_URL]` |
 | API | `[API_URL]` |
@@ -37,7 +37,7 @@
 | 11 | `.kiro/specs/specdrift-mvp.md` | 10 requirements |
 | 12 | Google Form registrasi | User confirmed |
 
-### Belum � Stage 2 (Build)
+### Selesai — Stage 2 (Build, Day 1–10)
 
 | # | Item | Target Hari | Status |
 |---|------|-------------|--------|
@@ -46,15 +46,20 @@
 | 15 | Sample naive-agent-repo | Day 2 | ✅ |
 | 16 | Golden report JSON | Day 2 | ✅ |
 | 17 | FastAPI `/analyze` | Day 4 | ✅ |
-| 18 | API deploy (Railway/Fly) | Day 4 | ⏳ config ready |
-| 19 | Next.js demo website | Day 5�7 | ? |
-| 20 | Web deploy (Vercel) | Day 7 | ? |
-| 21 | Three.js hero | Day 7 | ? |
-| 22 | Kiro workflow screenshots | Day 9 | ? |
-| 23 | Architecture diagram | Day 10 | ? |
-| 24 | Demo video ? 3 min | Day 11 | ? |
-| 25 | Fresh clone test | Day 12 | ? |
-| 26 | Google Form submit | Day 12�13 | ? |
+| 19 | Next.js demo website | Day 5–7 | ✅ |
+| 20 | Web deploy (Vercel) | Day 7 | ✅ |
+| 21 | Three.js hero | Day 7 | ✅ |
+| 22 | Kiro workflow screenshots | Day 9 | ✅ |
+| 23 | Architecture diagram | Day 10 | ✅ |
+
+### Sisa — Stage 2 (Day 11–13)
+
+| # | Item | Target Hari | Status |
+|---|------|-------------|--------|
+| 18 | API deploy (Railway/Fly) | Day 4 | ⏳ config ready (web has golden fallback) |
+| 24 | Demo video ≤ 3 min | Day 11 | ☐ |
+| 25 | Fresh clone test | Day 12 | ☐ |
+| 26 | Google Form submit | Day 12–13 | ☐ |
 
 ---
 
@@ -62,16 +67,108 @@
 
 | Kategori | Target | Actual |
 |----------|--------|--------|
-| Application Quality | 34/40 | |
-| Kiro Usage | 18/20 | |
-| Documentation | 16/20 | |
-| Innovation & Potential | 12/15 | |
-| Presentation | 4/5 | |
-| **TOTAL** | **84/100** | |
+| Application Quality | 34/40 | 32/40 |
+| Kiro Usage | 18/20 | 17/20 |
+| Documentation | 16/20 | 15/20 |
+| Innovation & Potential | 12/15 | 11/15 |
+| Presentation | 4/5 | 2/5 |
+| **TOTAL** | **84/100** | **77/100** |
+
+> Checkpoint Day 10 — presentation score naik setelah video (Day 11).
 
 ---
 
 ## Daily Log
+
+### 20 Agustus 2026 — Day 10 ✅
+
+**Focus:** Documentation + Architecture
+
+- `docs/assets/architecture.png` — system diagram (Web → API → Engine → I/O)
+- `scripts/generate-architecture-diagram.py` — reproducible diagram generator
+- `api/app/main.py` — OpenAPI metadata: tags, examples, contact, license
+- `api/tests/test_api.py` — test `/docs`, `/redoc`, `/openapi.json`
+- `README.md` — juri-facing polish: architecture image, API docs section, troubleshooting, verified testing steps
+- `docs/09-SUBMISSION-CHECKLIST.md` — documentation items checked
+- GitHub repo verified public: https://github.com/adindamochamad/SpecDrift
+- **Checkpoint push:** web app, docs assets (15 PNG), scripts, OpenAPI — ready for Day 11 video
+- **EOD check:** `./scripts/demo.sh` exit 0 · 44 tests PASS · OpenAPI /docs ✅
+
+**Next (Day 11):** Demo video recording + edit
+
+### 19 Agustus 2026 — Day 9 ✅
+
+**Focus:** Kiro Documentation
+
+- `.kiro/steering/product.md` — konvensi bahasa, arsitektur, testing, scoring
+- `.kiro/specs/specdrift-mvp.md` — implementation status table (10/10 requirements ✅)
+- `.kiro/hooks/pre-commit.md` — sudah ada, verified
+- `docs/assets/` — 14 Kiro workflow screenshots (kiro-01 s/d kiro-11)
+- `scripts/generate-kiro-assets.py` — generator screenshot dari konten proyek aktual
+- `docs/05-KIRO-WORKFLOW.md` — workflow lengkap dengan screenshot embedded
+- `README.md` — section "How Kiro Was Used" expanded (workflow, dogfooding, screenshots)
+- `web/components/AlurKiro.tsx` — screenshot aktual menggantikan placeholder
+- Dogfooding: `specdrift analyze --self` → **100% fidelity**, 8/8 requirements matched
+- **EOD check:** `.kiro/` complete · 14 screenshots · README Kiro section ✅
+
+**Next (Day 10):** Architecture diagram, README polish, OpenAPI docs
+
+### 18 Agustus 2026 — Day 8 ✅
+
+**Focus:** Integration + Bug Fixes (Buffer Day)
+
+- `scripts/demo.sh` — auto venv Python 3.11+, validasi 3 demo modes (web/CLI/self)
+- `scripts/cek-produksi.sh` — production smoke test + PageSpeed Insights
+- Production E2E: Run SpecDrift di https://web-flax-xi-10.vercel.app → 3 CRITICAL, fidelity 61%
+- `api/fly.toml` — CORS updated untuk Vercel production URL
+- Mobile: Three.js hidden ≤768px, SVG fallback aktif (sudah Day 7)
+- **EOD check:** `./scripts/demo.sh` exit 0 · 37 engine + 7 API tests PASS ✅
+
+**Next (Day 9):** Kiro docs, steering, hooks, screenshots
+
+### 17 Agustus 2026 — Day 7 ✅
+
+**Focus:** Web — Polish + Three.js
+
+- `web/components/SpecDriftScene.tsx` — Three.js wireframe doc drift (spec → diverging paths)
+- `web/components/FallbackHeroSvg.tsx` — SVG fallback mobile / reduced-motion
+- `web/components/PenyediaLenis.tsx` — Lenis smooth scroll
+- `web/components/PenunjukSilang.tsx` — custom crosshair di demo section
+- `web/components/BagianHero.tsx` — dynamic import R3F scene + fallback
+- `web/lib/api.ts` — fallback golden report jika API tidak tersedia (production-safe)
+- `web/vercel.json` + `.env.example` — siap deploy Vercel
+- Scan line loader enhanced, drift sequential pulse + muncul animation
+- **EOD check:** `npm run build` ✅ · live https://web-flax-xi-10.vercel.app ✅
+
+**Next (Day 8):** E2E production test, `demo.sh`, Lighthouse audit
+
+### 16 Agustus 2026 — Day 6 ✅
+
+**Focus:** Web — Hero + Sections
+
+- `web/components/BagianHero.tsx` — gradient mesh bg, animated blobs, stats bar
+- `web/components/CaraKerja.tsx` — bento grid 3 langkah (Parse · Scan · Report)
+- `web/components/AlurKiro.tsx` — timeline Kiro workflow + screenshot placeholders
+- `web/components/DampakPerbandingan.tsx` — before/after impact comparison
+- `web/components/FooterSitus.tsx` — GitHub, MIT, Kiro badge
+- `web/app/globals.css` — section styles + responsive mobile pass
+- **EOD check:** Full page scrollable, semua section present, `npm run build` ✅
+
+**Next (Day 7):** Three.js hero, drift animations polish, deploy Vercel
+
+### 15 Agustus 2026 — Day 5 ✅
+
+**Focus:** Web — Foundation + Demo Panel
+
+- `web/` — Next.js 15 App Router, Tailwind v4, design tokens dari ATM doc
+- `web/app/layout.tsx` — Instrument Serif + Geist Sans/Mono
+- `web/components/DemoBersebelahan.tsx` — 3-panel side-by-side (spec · code · report)
+- `web/components/PenghitungFidelitas.tsx` — animasi counter 0 → 61%
+- `web/lib/api.ts` — POST `/analyze` via `NEXT_PUBLIC_API_URL`
+- Scan line loader, drift pulse highlights, banner "Would you ship this?"
+- **EOD check:** `npm run dev` + API lokal → Run SpecDrift → fidelity 61%, 3 CRITICAL ✅
+
+**Next (Day 6):** Hero polish, HowItWorks bento, Impact section, responsive pass
 
 ### 14 Agustus 2026 — Day 4 ✅
 
@@ -142,7 +239,12 @@ specdrift analyze --self
 
 # API (Day 4)
 cd ../api
+source ../engine/.venv/bin/activate
 uvicorn app.main:app --reload --port 8000
+
+# Web (Day 5)
+cd ../web && npm run dev
+# Buka http://localhost:3000 → Run SpecDrift
 # curl -X POST http://localhost:8000/analyze -H "Content-Type: application/json" -d '{"sample":"naive-agent"}'
 ```
 

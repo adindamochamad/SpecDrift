@@ -90,3 +90,16 @@ def test_cors_headers_present(klien_api) -> None:
     )
     assert respons.status_code == 200
     assert "access-control-allow-origin" in respons.headers
+
+
+def test_openapi_docs_available(klien_api) -> None:
+    """Dokumentasi OpenAPI tersedia di /docs, /redoc, dan /openapi.json."""
+    assert klien_api.get("/docs").status_code == 200
+    assert klien_api.get("/redoc").status_code == 200
+
+    respons = klien_api.get("/openapi.json")
+    assert respons.status_code == 200
+    schema = respons.json()
+    assert schema["info"]["title"] == "SpecDrift API"
+    assert "/analyze" in schema["paths"]
+    assert "/health" in schema["paths"]

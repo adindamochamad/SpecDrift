@@ -11,7 +11,14 @@ class PermintaanAnalisis(BaseModel):
     sample: str = Field(
         default="naive-agent",
         description="Identifier sample bawaan (saat ini: naive-agent)",
+        json_schema_extra={"examples": ["naive-agent"]},
     )
+
+    model_config = {
+        "json_schema_extra": {
+            "examples": [{"sample": "naive-agent"}],
+        }
+    }
 
 
 class DriftResponse(BaseModel):
