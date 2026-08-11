@@ -1,4 +1,4 @@
-# Metrik Kemenangan — SpecDrift vs Alternatif
+# Metrik Kemenangan ï¿½ SpecDrift vs Alternatif
 
 > Referensi lengkap dari evaluasi Stage 1. Update setelah build dengan skor aktual.
 
@@ -10,8 +10,8 @@
 |-----------|-------|
 | Hackathon | Ready, Spec, Ship 2026 |
 | Pemenang | Top 3 only |
-| Estimasi submission | 80–150 eligible |
-| Baseline win rate | 3/N ? **2–3.75%** |
+| Estimasi submission | 80ï¿½150 eligible |
+| Baseline win rate | 3/N ? **2ï¿½3.75%** |
 | Durasi tersisa saat GO | ~12 hari |
 | Peserta | Solo full-stack backend |
 
@@ -23,7 +23,7 @@
 |--------|-----------|-------------|---------------|
 | **9 Lensa (avg)** | **8.4** | 8.1 | 7.6 |
 | **Rubrik est.** | **~85/100** | ~80/100 | ~71/100 |
-| **Win Index** | **18–28%** | 12–20% | 6–12% |
+| **Win Index** | **18ï¿½28%** | 12ï¿½20% | 6ï¿½12% |
 | **Feasibility solo** | 8/10 | 7/10 | 6/10 |
 | **Theme alignment** | 95% | 40% | 55% |
 | **DeadDrop checklist** | 6/6 | 5/6 | 6/6* |
@@ -34,7 +34,7 @@
 
 ---
 
-## SpecDrift — Detail 9 Lensa
+## SpecDrift ï¿½ Detail 9 Lensa
 
 | # | Lensa | Bobot | Skor | Weighted |
 |---|-------|-------|------|----------|
@@ -54,13 +54,13 @@
 ## Win Index Formula
 
 ```
-Win Index = (Rubrik Score / 100) × Feasibility × Theme Alignment × Execution Quality
+Win Index = (Rubrik Score / 100) ï¿½ Feasibility ï¿½ Theme Alignment ï¿½ Execution Quality
             ????????????????????????????????????????????????????????????????????????
                                     Competition Factor
 
 SpecDrift (good execution):
-  = (85/100) × 0.8 × 0.95 × 1.0 / 0.03
-  ? 0.85 × 0.8 × 0.95 / 0.03
+  = (85/100) ï¿½ 0.8 ï¿½ 0.95 ï¿½ 1.0 / 0.03
+  ? 0.85 ï¿½ 0.8 ï¿½ 0.95 / 0.03
   ? 21.5% ? range 18-28% accounting for uncertainty
 ```
 
@@ -70,10 +70,10 @@ SpecDrift (good execution):
 
 | Skenario | Win Index | Kondisi |
 |----------|-----------|---------|
-| **Best case** | 25–28% | MVP jalan, demo premium, video strong, Kiro docs lengkap |
-| **Good case** | 18–22% | Engine solid, web decent, docs complete |
-| **Mediocre** | 8–12% | Engine OK, web generic, docs minimal |
-| **Fail** | 0–3% | Demo broken, incomplete submission |
+| **Best case** | 25ï¿½28% | MVP jalan, demo premium, video strong, Kiro docs lengkap |
+| **Good case** | 18ï¿½22% | Engine solid, web decent, docs complete |
+| **Mediocre** | 8ï¿½12% | Engine OK, web generic, docs minimal |
+| **Fail** | 0ï¿½3% | Demo broken, incomplete submission |
 
 ---
 
@@ -83,7 +83,7 @@ SpecDrift (good execution):
 
 | Factor | Impact |
 |--------|--------|
-| Demo side-by-side sempurna | +3–5% |
+| Demo side-by-side sempurna | +3ï¿½5% |
 | Dogfooding `--self` live di video | +2% |
 | Kiro workflow 5+ screenshots | +2% (Kiro Usage) |
 | Architecture diagram professional | +1% |
@@ -119,7 +119,7 @@ SpecDrift (good execution):
 | Metrik | Pre-Build (Est.) | Post-Build (Actual) |
 |--------|-----------------|---------------------|
 | Rubrik total | 85/100 | |
-| Win Index | 18–28% | |
+| Win Index | 18ï¿½28% | |
 | Lighthouse Performance | 85+ | |
 | Engine test coverage | 80%+ | |
 | Self-analysis fidelity | 85%+ | |
@@ -129,8 +129,8 @@ SpecDrift (good execution):
 
 ## Keputusan Final
 
-**GO SpecDrift** — highest win index, best theme alignment, feasible solo.
+**GO SpecDrift** ï¿½ highest win index, best theme alignment, feasible solo.
 
 Gap vs alternatif:
-- vs TestTheater: **+6–8%** win index
-- vs MigrationTrap: **+12–16%** win index
+- vs TestTheater: **+6ï¿½8%** win index
+- vs MigrationTrap: **+12ï¿½16%** win index

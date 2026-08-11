@@ -1,7 +1,7 @@
 # SpecDrift MVP Specification
 
 > Spec file for Kiro spec-driven development.
-> This file IS the product spec — SpecDrift will analyze code against THIS document.
+> This file IS the product spec ï¿½ SpecDrift will analyze code against THIS document.
 
 ---
 

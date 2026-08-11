@@ -1,6 +1,6 @@
-# Architecture — SpecDrift
+# Architecture ï¿½ SpecDrift
 
-> Desain teknis MVP — feasible solo 12 hari.
+> Desain teknis MVP ï¿½ feasible solo 12 hari.
 
 ---
 
@@ -36,7 +36,7 @@
 
 ## 2. Engine Modules (Python)
 
-### `parser.py` — Spec Parser
+### `parser.py` ï¿½ Spec Parser
 
 **Input:** Markdown spec file path
 **Output:** `list[Requirement]`
@@ -56,7 +56,7 @@ class Requirement:
 - Extract technical keywords: JWT, bcrypt, rate limit, etc.
 - Fallback: split by `##` headings if no REQ- IDs
 
-### `scanner.py` — Code Scanner
+### `scanner.py` ï¿½ Code Scanner
 
 **Input:** Repository directory path
 **Output:** `CodebaseSnapshot`
@@ -75,7 +75,7 @@ class CodebaseSnapshot:
 - Build keyword index for fast lookup
 - Identify test files by path pattern (`test_`, `_test.`, `tests/`)
 
-### `differ.py` — Drift Detector
+### `differ.py` ï¿½ Drift Detector
 
 **Input:** `list[Requirement]` + `CodebaseSnapshot`
 **Output:** `DriftReport`
@@ -99,7 +99,7 @@ class DriftReport:
     metode: str            # "pattern_v1"
 ```
 
-**Matching algorithm (MVP v1 — pattern-based):**
+**Matching algorithm (MVP v1 ï¿½ pattern-based):**
 
 ```
 For each requirement:
@@ -117,7 +117,7 @@ For each requirement:
 - `@patch` / `mock` covering entire function under test
 - Test file exists but no import of module under test
 
-### `cli.py` — CLI Entry
+### `cli.py` ï¿½ CLI Entry
 
 ```bash
 specdrift analyze --spec PATH --repo PATH [--format json|table]

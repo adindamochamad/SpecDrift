@@ -148,12 +148,27 @@ def ekstrak_kata_kunci(teks: str) -> list[str]:
             frasa = re.sub(r"\s+", " ", cocok.group().lower())
             kata_kunci.add(frasa)
 
-    # Angka signifikan dalam konteks teknis (status code, limit, cost factor)
+    # Angka signifikan: status code HTTP (3 digit) atau cost factor bcrypt
     for cocok in re.finditer(
-        r"\b(?:status\s+)?(\d{2,3})\b",
+        r"(?:status\s+)?(\d{3})\b|cost\s+factor\s+of\s+(\d+)",
         teks,
         re.IGNORECASE,
     ):
-        kata_kunci.add(cocok.group(1))
+        angka = cocok.group(1) or cocok.group(2)
+        if angka:
+            kata_kunci.add(angka)
+
+    # Istilah teknis umum dari MVP spec (bukan angka ambigu)
+    for istilah in (
+        "pytest",
+        "click",
+        "fastapi",
+        "markdown",
+        "openapi",
+        "README",
+        "MIT",
+    ):
+        if re.search(rf"\b{istilah}\b", teks, re.IGNORECASE):
+            kata_kunci.add(istilah if istilah != "README" else "README")
 
     return sorted(kata_kunci, key=str.lower)

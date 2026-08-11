@@ -1,4 +1,4 @@
-# Submission Checklist ù Ready, Spec, Ship Hackathon
+# Submission Checklist ÔøΩ Ready, Spec, Ship Hackathon
 
 > Centang setiap item sebelum submit Google Form.
 > Deadline: **23 Agustus 2026, 23:59 UTC**
@@ -11,7 +11,7 @@
 - [ ] Bukan karyawan Trivial Business Limited, AWS, Kiro, atau afiliasi
 - [ ] Warga Indonesia (tidak terkena restricted countries)
 - [ ] Solo participant
-- [ ] Proyek dibuat selama Competition Period (8ù23 Agustus 2026)
+- [ ] Proyek dibuat selama Competition Period (8ÔøΩ23 Agustus 2026)
 - [ ] Tidak ada konflik kepentingan dengan Host/Sponsor
 
 ---
@@ -21,7 +21,7 @@
 - [ ] Public GitHub repository
 - [ ] Open source license (MIT recommended)
 - [ ] **`.kiro/` directory present and committed**
-- [ ] `.kiro/specs/` ù substantive spec file(s)
+- [ ] `.kiro/specs/` ÔøΩ substantive spec file(s)
 - [ ] Complete README with:
   - [ ] Project description
   - [ ] How Kiro was used
@@ -36,11 +36,11 @@
 
 ## C. Kiro Usage (20 poin)
 
-- [ ] `.kiro/specs/specdrift-mvp.md` ù MVP specification
-- [ ] `.kiro/steering/product.md` ù coding conventions
-- [ ] `.kiro/hooks/pre-commit.md` ù agent hook config
-- [ ] README section "How Kiro Was Used" ù complete with table
-- [ ] `docs/05-KIRO-WORKFLOW.md` ù detailed workflow
+- [ ] `.kiro/specs/specdrift-mvp.md` ÔøΩ MVP specification
+- [ ] `.kiro/steering/product.md` ÔøΩ coding conventions
+- [ ] `.kiro/hooks/pre-commit.md` ÔøΩ agent hook config
+- [ ] README section "How Kiro Was Used" ÔøΩ complete with table
+- [ ] `docs/05-KIRO-WORKFLOW.md` ÔøΩ detailed workflow
 - [ ] Min 5 Kiro screenshots in `docs/assets/`
 - [ ] Demo video shows Kiro workflow (? 30 detik)
 - [ ] Dogfooding story documented
@@ -90,7 +90,7 @@
 
 - [ ] Video quality good (1080p recommended)
 - [ ] Pacing: hook in first 10 seconds
-- [ ] Wow moment at 45ù90 seconds
+- [ ] Wow moment at 45ÔøΩ90 seconds
 - [ ] Professional but not overproduced
 
 ---
@@ -108,7 +108,7 @@
 
 - [ ] Repository URL
 - [ ] Demo video URL
-- [ ] Project title: "SpecDrift ù Spec Fidelity Guard for Agentic Development"
+- [ ] Project title: "SpecDrift ÔøΩ Spec Fidelity Guard for Agentic Development"
 - [ ] Short description (? 250 chars)
 - [ ] How Kiro was used (detailed paragraph)
 - [ ] Submitted before deadline
@@ -177,7 +177,7 @@ cd web && npm install && npm run dev
 
 ## Submission Form Link
 
-[Google Form](https://codingagents.fyi/hackathon/kiro/) ù click "Open Submission Form"
+[Google Form](https://codingagents.fyi/hackathon/kiro/) ÔøΩ click "Open Submission Form"
 
 ---
 

@@ -2,7 +2,7 @@
 
 **The spec fidelity guard for agentic development.**
 
-> What happens when your agent ships code that passes every test — but doesn't match the spec you approved?
+> What happens when your agent ships code that passes every test ï¿½ but doesn't match the spec you approved?
 
 Built for the [Ready, Spec, Ship Hackathon](https://codingagents.fyi/hackathon/kiro/) sponsored by Kiro.
 
@@ -16,7 +16,7 @@ Agentic coding tools can produce code that:
 - Builds successfully ?
 - **Does not implement what the approved spec says** ?
 
-Traditional CI only checks *"does it break?"* — not *"does it match what we agreed to build?"*
+Traditional CI only checks *"does it break?"* ï¿½ not *"does it match what we agreed to build?"*
 
 SpecDrift closes that gap.
 
@@ -26,7 +26,7 @@ SpecDrift closes that gap.
 
 1. **Parses** your approved specification (`.kiro/specs/`, markdown requirements)
 2. **Scans** the actual codebase for implementation evidence
-3. **Reports** divergences with a **Spec Fidelity Score** (0–100%)
+3. **Reports** divergences with a **Spec Fidelity Score** (0ï¿½100%)
 
 ```
 Tests: 12/12 PASS  |  Spec Fidelity: 61%  |  3 CRITICAL drifts
@@ -38,8 +38,8 @@ Tests: 12/12 PASS  |  Spec Fidelity: 61%  |  3 CRITICAL drifts
 
 | | URL |
 |---|---|
-| **Website** | `[LIVE_URL]` — *coming soon* |
-| **API** | `[API_URL]` — *coming soon* |
+| **Website** | `[LIVE_URL]` ï¿½ *coming soon* |
+| **API** | `[API_URL]` ï¿½ *coming soon* |
 
 ### Quick Try (Local)
 
@@ -47,18 +47,24 @@ Tests: 12/12 PASS  |  Spec Fidelity: 61%  |  3 CRITICAL drifts
 git clone https://github.com/adindamochamad/SpecDrift
 cd SpecDrift
 
-# Install engine
-cd engine && pip install -e ".[dev]"
+# Install engine + API (venv recommended)
+cd engine
+python3 -m venv .venv && source .venv/bin/activate
+pip install -e ".[dev]"
+cd ../api && pip install -e ".[dev]"
 
 # Run analysis on sample repo
 specdrift analyze \
   --spec ../samples/approved-spec/requirements.md \
   --repo ../samples/naive-agent-repo
 
+# Start API server
+uvicorn app.main:app --reload --port 8000
+# curl -X POST http://localhost:8000/analyze -H "Content-Type: application/json" -d '{"sample":"naive-agent"}'
+
 # Expected output:
 # Spec Fidelity: 61%
-# Tests would pass: likely yes (not SpecDrift's concern)
-# Drifts found: 3 critical, 1 warning
+# Drifts found: 3 critical
 ```
 
 ---
@@ -94,9 +100,9 @@ See [docs/05-KIRO-WORKFLOW.md](./docs/05-KIRO-WORKFLOW.md) for the full workflow
                     ????????????????
 ```
 
-- **Engine:** Python — requirement extraction, pattern matching, scoring
-- **API:** FastAPI — `/analyze` endpoint for web demo
-- **Web:** Next.js — interactive side-by-side demo for judges
+- **Engine:** Python ï¿½ requirement extraction, pattern matching, scoring
+- **API:** FastAPI ï¿½ `/analyze` endpoint for web demo
+- **Web:** Next.js ï¿½ interactive side-by-side demo for judges
 
 Full details: [docs/04-ARCHITECTURE.md](./docs/04-ARCHITECTURE.md)
 
@@ -171,7 +177,7 @@ curl -X POST http://localhost:8000/analyze \
 
 ## Demo Video
 
-[VIDEO_URL] — *3 minute walkthrough*
+[VIDEO_URL] ï¿½ *3 minute walkthrough*
 
 ---
 
@@ -183,4 +189,4 @@ MIT
 
 ## Author
 
-Solo submission — Ready, Spec, Ship Hackathon 2026
+Solo submission ï¿½ Ready, Spec, Ship Hackathon 2026

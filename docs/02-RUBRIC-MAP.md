@@ -1,4 +1,4 @@
-# Rubric Map — SpecDrift ? 100 Poin Juri
+# Rubric Map ï¿½ SpecDrift ? 100 Poin Juri
 
 > Mapping eksplisit setiap elemen proyek ke rubrik resmi hackathon.
 > Tie-break order: Application Quality ? Kiro Usage ? Documentation ? Innovation ? Presentation
@@ -19,13 +19,13 @@
 | **Documentation** | Completeness | 10 |
 | | Setup Instructions | 10 |
 | | **Subtotal** | **20** |
-| **Innovation & Potential** | — | 15 |
-| **Presentation** | — | 5 |
+| **Innovation & Potential** | ï¿½ | 15 |
+| **Presentation** | ï¿½ | 5 |
 | **TOTAL** | | **100** |
 
 ---
 
-## Application Quality — Target 34/40
+## Application Quality ï¿½ Target 34/40
 
 ### Functionality & Completeness (15) ? Target 13
 
@@ -37,7 +37,7 @@
 | Output JSON + human-readable | `--format json` dan `--format table` |
 | Edge case handled | Empty spec, empty repo ? graceful error |
 
-**Proof artifact:** `engine/tests/test_analyze.py` — min 8 test cases
+**Proof artifact:** `engine/tests/test_analyze.py` ï¿½ min 8 test cases
 
 ### Real-World Value (15) ? Target 13
 
@@ -64,7 +64,7 @@
 
 ---
 
-## Kiro Usage — Target 18/20
+## Kiro Usage ï¿½ Target 18/20
 
 ### Effective Use of Features (10) ? Target 9
 
@@ -88,7 +88,7 @@
 
 ---
 
-## Documentation — Target 16/20
+## Documentation ï¿½ Target 16/20
 
 ### Completeness (10) ? Target 8
 
@@ -114,7 +114,7 @@
 
 ---
 
-## Innovation & Potential — Target 12/15
+## Innovation & Potential ï¿½ Target 12/15
 
 | Angle | Score Impact |
 |-------|-------------|
@@ -129,14 +129,14 @@
 
 ---
 
-## Presentation — Target 4/5
+## Presentation ï¿½ Target 4/5
 
 | Element | Requirement |
 |---------|-------------|
 | Video ? 3 menit | Wajib |
 | Shows working demo | Live SpecDrift run |
 | Explains Kiro usage | Min 30 detik dedicated |
-| Wow moment | Detik 45–90: side-by-side reveal |
+| Wow moment | Detik 45ï¿½90: side-by-side reveal |
 | Clear audio + pacing | Script di 10-VIDEO-SCRIPT.md |
 
 ---
@@ -145,13 +145,13 @@
 
 | Kategori | Target | Actual | Notes |
 |----------|--------|--------|-------|
-| App Quality — Functionality | 13 | | |
-| App Quality — Value | 13 | | |
-| App Quality — Code | 8 | | |
-| Kiro — Features | 9 | | |
-| Kiro — Workflows | 9 | | |
-| Docs — Completeness | 8 | | |
-| Docs — Setup | 8 | | |
+| App Quality ï¿½ Functionality | 13 | | |
+| App Quality ï¿½ Value | 13 | | |
+| App Quality ï¿½ Code | 8 | | |
+| Kiro ï¿½ Features | 9 | | |
+| Kiro ï¿½ Workflows | 9 | | |
+| Docs ï¿½ Completeness | 8 | | |
+| Docs ï¿½ Setup | 8 | | |
 | Innovation | 12 | | |
 | Presentation | 4 | | |
 | **TOTAL** | **84** | | |
@@ -162,8 +162,8 @@
 
 Jika skor dekat dengan proyek lain, kita menang tie-break karena:
 
-1. **Application Quality** — demo side-by-side lebih convincing dari slide
-2. **Kiro Usage** — literal embodiment of "Spec to Ship" theme
+1. **Application Quality** ï¿½ demo side-by-side lebih convincing dari slide
+2. **Kiro Usage** ï¿½ literal embodiment of "Spec to Ship" theme
 
 ---
 

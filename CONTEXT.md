@@ -1,4 +1,4 @@
-# SpecDrift ó Master Context
+# SpecDrift ÔøΩ Master Context
 
 > **Entry point tunggal.** Baca file ini dulu, lalu drill-down ke folder `docs/` sesuai kebutuhan.
 > Paste file ini di awal sesi kerja Kiro sebagai konteks penuh.
@@ -15,19 +15,19 @@
 | **Sponsor** | Kiro |
 | **Host** | John Crickett (Trivial Business Limited) |
 | **Deadline** | 23 Agustus 2026, 23:59 UTC |
-| **Peserta** | Solo ó backend developer (PHP, Python, R, C++, MySQL) |
-| **Verdict Stage 1** | **GO** (Win Index ~18ñ28%) |
-| **Status** | Stage 2 ó Build & Deploy (belum mulai coding) |
+| **Peserta** | Solo ÔøΩ backend developer (PHP, Python, R, C++, MySQL) |
+| **Verdict Stage 1** | **GO** (Win Index ~18ÔøΩ28%) |
+| **Status** | Stage 2 ÔøΩ Build & Deploy (Day 2 selesai: parser + scanner + differ + CLI minimal) |
 
 ---
 
 ## One-Line Problem Statement
 
-> **"What happens when your agent ships code that passes every test ó but doesn't match the spec you approved?"**
+> **"What happens when your agent ships code that passes every test ÔøΩ but doesn't match the spec you approved?"**
 
 Versi Indonesia:
 
-> *"Apa yang terjadi kalau agent implement spec dengan percaya diri ó semua test hijau ó tapi kode tidak match spec yang kamu approve?"*
+> *"Apa yang terjadi kalau agent implement spec dengan percaya diri ÔøΩ semua test hijau ÔøΩ tapi kode tidak match spec yang kamu approve?"*
 
 ---
 
@@ -42,7 +42,7 @@ Approved Spec  ??compare???  Actual Code  ???  Drift Report
                               (12/12 PASS ? misleading!)
 ```
 
-**Killer feature:** Spec Fidelity Score ó persentase kesesuaian spec vs code, independen dari test pass rate.
+**Killer feature:** Spec Fidelity Score ÔøΩ persentase kesesuaian spec vs code, independen dari test pass rate.
 
 ---
 
@@ -51,7 +51,7 @@ Approved Spec  ??compare???  Actual Code  ???  Drift Report
 1. **Align literal tema hackathon:** Ready ? **Spec** ? Ship
 2. **Rubrik Kiro Usage 20 poin:** proyek = meta-manifestasi spec-driven development
 3. **DeadDrop/BACKSTOP pattern:** failure mode insomnia-grade (confident + wrong + green CI)
-4. **Lulus ChatGPT Test:** butuh repo, spec files, static analysis ó bukan prompt wrapper
+4. **Lulus ChatGPT Test:** butuh repo, spec files, static analysis ÔøΩ bukan prompt wrapper
 5. **Feasible solo 12 hari:** MVP = text diff + requirement extraction, bukan full AST v1
 6. **Side-by-side demo natural:** spec | code | drift report dalam satu layar
 
@@ -61,19 +61,56 @@ Approved Spec  ??compare???  Actual Code  ???  Drift Report
 
 | File | Isi |
 |------|-----|
-| [README.md](./README.md) | README untuk juri ó setup, run, test |
+| [README.md](./README.md) | README untuk juri ÔøΩ setup, run, test |
 | [docs/01-STRATEGI-HACKATHON.md](./docs/01-STRATEGI-HACKATHON.md) | Strategi menang lengkap |
 | [docs/02-RUBRIC-MAP.md](./docs/02-RUBRIC-MAP.md) | Mapping ke rubrik 100 poin |
 | [docs/03-DEMO-CONCEPT.md](./docs/03-DEMO-CONCEPT.md) | Side-by-side demo + wow moment |
 | [docs/04-ARCHITECTURE.md](./docs/04-ARCHITECTURE.md) | Stack, API, engine design |
 | [docs/05-KIRO-WORKFLOW.md](./docs/05-KIRO-WORKFLOW.md) | Dokumentasi penggunaan Kiro (wajib 20 poin) |
 | [docs/06-DESIGN-ATM.md](./docs/06-DESIGN-ATM.md) | Riset visual + synthesis Stage 2 |
-| [docs/07-TIMELINE-12-HARI.md](./docs/07-TIMELINE-12-HARI.md) | Rencana harian Aug 11ñ23 |
+| [docs/07-TIMELINE-12-HARI.md](./docs/07-TIMELINE-12-HARI.md) | Rencana harian Aug 11ÔøΩ23 |
 | [docs/08-METRIK-KEMENANGAN.md](./docs/08-METRIK-KEMENANGAN.md) | Win index & perbandingan ide |
 | [docs/09-SUBMISSION-CHECKLIST.md](./docs/09-SUBMISSION-CHECKLIST.md) | Checklist submit ke Google Form |
 | [docs/10-VIDEO-SCRIPT.md](./docs/10-VIDEO-SCRIPT.md) | Script demo video ?3 menit |
-| [.kiro/specs/specdrift-mvp.md](./.kiro/specs/specdrift-mvp.md) | Spec MVP ó dogfooding |
+| [.kiro/specs/specdrift-mvp.md](./.kiro/specs/specdrift-mvp.md) | Spec MVP ÔøΩ dogfooding |
 | [samples/](./samples/) | Sample repos untuk demo side-by-side |
+
+---
+
+## Build Progress (Log Memory)
+
+| Hari | Tanggal | Selesai | EOD Check |
+|------|---------|---------|-----------|
+| Day 1 | 11 Agu | `engine/` init, `parser.py`, 10 unit tests | `pytest test_parser` ‚úÖ |
+| Day 2 | 12 Agu | `scanner.py`, `differ.py`, `analyze.py`, `cli.py` (minimal), `naive-agent-repo`, `golden-report.json`, 22 tests | `specdrift analyze` ‚Üí 61% fidelity ‚úÖ |
+| Day 3 | 13 Agu | *next:* CLI polish, `--self`, coverage ‚â•80% | CLI end-to-end |
+
+### Modul Engine (aktual)
+
+| Modul | File | Status |
+|-------|------|--------|
+| Parser | `engine/specdrift/parser.py` | ‚úÖ Day 1 |
+| Scanner | `engine/specdrift/scanner.py` | ‚úÖ Day 2 |
+| Differ | `engine/specdrift/differ.py` | ‚úÖ Day 2 |
+| Analyze | `engine/specdrift/analyze.py` | ‚úÖ Day 2 |
+| CLI | `engine/specdrift/cli.py` | ‚ö†Ô∏è minimal (Day 2), polish Day 3 |
+| API | `api/` | ‚òê Day 4 |
+| Web | `web/` | ‚òê Day 5‚Äì7 |
+
+### Sample Demo (aktual)
+
+| Fixture | Status | Catatan |
+|---------|--------|---------|
+| `samples/approved-spec/requirements.md` | ‚úÖ | 4 requirements (REQ-001‚Äì004) |
+| `samples/naive-agent-repo/` | ‚úÖ | 3 critical drifts disengaja |
+| `samples/golden-report.json` | ‚úÖ | fidelity_score: 61, 3 drifts |
+
+### Keputusan Teknis Day 2
+
+- Fidelity score: penalty-based (critical ‚àí13, warning ‚àí5) ‚Üí 3 critical = **61%**
+- Drift evidence: hanya berkas kode (`.md` di repo diabaikan untuk matching)
+- Test theater digabung ke drift REQ-003 (password/bcrypt)
+- CLI butuh venv lokal: `python3 -m venv .venv && source .venv/bin/activate`
 
 ---
 
@@ -101,21 +138,23 @@ SpecDrift/
 ??? .kiro/
 ?   ??? specs/
 ?   ??? steering/
-??? engine/                    # Python spec diff engine
+??? engine/                    # Python spec diff engine ‚úÖ Day 1‚Äì2
 ?   ??? specdrift/
-?   ?   ??? parser.py          # Parse spec requirements
-?   ?   ??? scanner.py         # Scan codebase
-?   ?   ??? differ.py          # Compare & score
-?   ?   ??? cli.py             # CLI entry
+?   ?   ??? parser.py          # ‚úÖ Parse spec requirements
+?   ?   ??? scanner.py         # ‚úÖ Scan codebase + keyword index
+?   ?   ??? differ.py          # ‚úÖ Compare & score drift
+?   ?   ??? analyze.py         # ‚úÖ Orchestration
+?   ?   ??? cli.py             # ‚ö†Ô∏è Minimal CLI (polish Day 3)
 ?   ??? pyproject.toml
-?   ??? tests/
-??? api/                       # FastAPI wrapper
+?   ??? tests/                 # ‚úÖ 22 tests PASS
+??? api/                       # FastAPI wrapper ‚òê Day 4
 ?   ??? app/
-??? web/                       # Next.js demo site
+??? web/                       # Next.js demo site ‚òê Day 5‚Äì7
 ?   ??? app/
-??? samples/                   # Demo fixtures
-?   ??? naive-agent-repo/
-?   ??? approved-spec/
+??? samples/                   # Demo fixtures ‚úÖ Day 2
+?   ??? naive-agent-repo/      # ‚úÖ 3 deliberate drifts
+?   ??? approved-spec/         # ‚úÖ
+?   ??? golden-report.json     # ‚úÖ
 ??? scripts/
     ??? demo.sh
 ```
@@ -124,21 +163,24 @@ SpecDrift/
 
 ## Aturan Emas Build
 
-1. **Satu fitur killer** ó Spec Fidelity Score + drift report. Sisanya optional.
-2. **Demo harus jalan tanpa API key** ó juri tidak boleh stuck di setup.
-3. **Dogfooding** ó SpecDrift menganalisis repo SpecDrift sendiri.
-4. **`.kiro/` directory wajib ada** ó rules hackathon.
-5. **Jangan loncat Stage 2 ATM** ó riset visual dulu sebelum generate UI.
-6. **Anti AI-generated look** ó lihat checklist di `docs/06-DESIGN-ATM.md`.
+1. **Satu fitur killer** ÔøΩ Spec Fidelity Score + drift report. Sisanya optional.
+2. **Demo harus jalan tanpa API key** ÔøΩ juri tidak boleh stuck di setup.
+3. **Dogfooding** ÔøΩ SpecDrift menganalisis repo SpecDrift sendiri.
+4. **`.kiro/` directory wajib ada** ÔøΩ rules hackathon.
+5. **Jangan loncat Stage 2 ATM** ÔøΩ riset visual dulu sebelum generate UI.
+6. **Anti AI-generated look** ÔøΩ lihat checklist di `docs/06-DESIGN-ATM.md`.
 
 ---
 
-## Quick Commands (Target ó setelah build)
+## Quick Commands (Target ÔøΩ setelah build)
 
 ```bash
-# CLI lokal
-cd engine && pip install -e ".[dev]"
+# CLI lokal (butuh venv)
+cd engine
+python3 -m venv .venv && source .venv/bin/activate
+pip install -e ".[dev]"
 specdrift analyze --spec ../samples/approved-spec/requirements.md --repo ../samples/naive-agent-repo
+# Expected: Fidelity 61%, 3 CRITICAL drifts
 
 # API lokal
 cd api && uvicorn app.main:app --reload
@@ -167,7 +209,7 @@ cd web && npm run dev
 
 | Proyek | Relasi |
 |--------|--------|
-| **DriftLock** (`../driftlock/`) | Konsep "drift" serupa tapi domain berbeda (campaign/image brief). **Jangan reuse code** ó hackathon butuh original work Aug 8ñ23. |
+| **DriftLock** (`../driftlock/`) | Konsep "drift" serupa tapi domain berbeda (campaign/image brief). **Jangan reuse code** ÔøΩ hackathon butuh original work Aug 8ÔøΩ23. |
 | **HeatRecall** (`../heatrecall/`) | Referensi struktur docs hackathon & submission workflow. |
 
 ---
@@ -176,11 +218,11 @@ cd web && npm run dev
 
 | Perintah | Aksi |
 |----------|------|
-| `Stage 2 ATM` | Mulai riset visual 5ñ8 referensi |
+| `Stage 2 ATM` | Mulai riset visual 5ÔøΩ8 referensi |
 | `Build engine` | Implement Python spec diff MVP |
 | `Build web` | Next.js demo site setelah ATM selesai |
 | `Status` | Update HACKATHON-STATUS.md |
 
 ---
 
-*Terakhir diupdate: 11 Agustus 2026*
+*Terakhir diupdate: 12 Agustus 2026 (Day 2 EOD)*

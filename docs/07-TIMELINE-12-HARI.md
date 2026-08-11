@@ -29,19 +29,20 @@ Week 2 (Aug 18-23): WEB + DOCS + VIDEO + SUBMIT
 
 ---
 
-## Hari 2 � Selasa, 12 Agustus
+## Hari 2 — Selasa, 12 Agustus ✅
 
 **Focus:** Scanner + Differ Core
 
-| Task | Output |
-|------|--------|
-| Implement `scanner.py` | Codebase walk + keyword index |
-| Implement `differ.py` v1 | Pattern-based drift detection |
-| Create naive-agent-repo sample | 3+ deliberate drifts |
-| Golden report JSON | `samples/golden-report.json` |
-| Integration test | analyze naive-agent ? matches golden |
+| Task | Output | Status |
+|------|--------|--------|
+| Implement `scanner.py` | Codebase walk + keyword index | ✅ |
+| Implement `differ.py` v1 | Pattern-based drift detection | ✅ |
+| Create naive-agent-repo sample | 3+ deliberate drifts | ✅ |
+| Golden report JSON | `samples/golden-report.json` | ✅ |
+| Integration test | analyze naive-agent → matches golden | ✅ |
+| Minimal CLI | `specdrift analyze` (bonus Day 2) | ✅ |
 
-**End of day check:** `specdrift analyze --spec ... --repo ...` prints drift report
+**End of day check:** `specdrift analyze --spec ... --repo ...` prints drift report ✅
 
 ---
 
@@ -51,30 +52,31 @@ Week 2 (Aug 18-23): WEB + DOCS + VIDEO + SUBMIT
 
 | Task | Output |
 |------|--------|
-| Implement `cli.py` | click CLI with --format json/table |
-| `--self` command | Dogfooding analysis |
-| Test theater heuristics | Detect assert True, mock patterns |
-| Fidelity score algorithm | Weighted scoring 0-100 |
-| Engine test coverage ? 80% | pytest --cov report |
+| Implement `cli.py` | click CLI with --format json/table | ✅ |
+| `--self` command | Dogfooding analysis | ✅ |
+| Test theater heuristics | Detect assert True, mock patterns | ✅ |
+| Fidelity score algorithm | Weighted scoring 0-100 | ✅ |
+| Engine test coverage ≥ 80% | pytest --cov report | ✅ |
 
-**End of day check:** CLI works end-to-end, tests green
+**End of day check:** CLI works end-to-end, tests green ✅
 
 ---
 
-## Hari 4 � Kamis, 14 Agustus
+## Hari 4 � Kamis, 14 Agustus ✅
+
 
 **Focus:** API Layer
 
-| Task | Output |
-|------|--------|
-| FastAPI project setup | `api/app/main.py` |
-| POST `/analyze` endpoint | Returns golden report for sample |
-| GET `/health` | Health check |
-| CORS config | Allow web origin |
-| API tests | pytest api tests |
-| Deploy API to Railway/Fly.io | Live API URL |
+| Task | Output | Status |
+|------|--------|--------|
+| FastAPI project setup | `api/app/main.py` | ✅ |
+| POST `/analyze` endpoint | Returns golden report for sample | ✅ |
+| GET `/health` | Health check | ✅ |
+| CORS config | Allow web origin | ✅ |
+| API tests | pytest api tests (7 PASS) | ✅ |
+| Deploy API to Railway/Fly.io | `api/Dockerfile` + `railway.toml` | ⏳ config ready |
 
-**End of day check:** `curl POST /analyze` returns JSON in < 500ms
+**End of day check:** `curl POST /analyze` returns JSON in < 500ms ✅ (~3ms lokal)
 
 ---
 

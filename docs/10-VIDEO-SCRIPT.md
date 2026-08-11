@@ -1,4 +1,4 @@
-# Demo Video Script ù SpecDrift
+# Demo Video Script ÔøΩ SpecDrift
 
 > **Target duration:** 2 menit 50 detik (buffer 10 detik under 3 min limit)
 > **Tone:** Confident, concise, developer-to-developer
@@ -10,7 +10,7 @@
 
 | Item | Setting |
 |------|---------|
-| Screen resolution | 1920ù1080 |
+| Screen resolution | 1920ÔøΩ1080 |
 | Browser | Chrome incognito (clean) |
 | Terminal | Dark theme, font 14pt |
 | Editor chrome | Hide or use highlight tool |
@@ -21,7 +21,7 @@
 
 ## Script
 
-### [0:00 ù 0:10] HOOK
+### [0:00 ÔøΩ 0:10] HOOK
 
 **Visual:** Black screen ? terminal showing green text: `Tests: 12/12 PASS ?`
 
@@ -35,37 +35,37 @@
 
 ---
 
-### [0:10 ù 0:20] PROBLEM
+### [0:10 ÔøΩ 0:20] PROBLEM
 
-**Visual:** Split screen ù left: spec document, right: code file. Highlight mismatch.
+**Visual:** Split screen ÔøΩ left: spec document, right: code file. Highlight mismatch.
 
 **Voiceover:**
-> "When AI agents implement your specs, they can produce code that passes every test ù while completely ignoring what you agreed to build."
+> "When AI agents implement your specs, they can produce code that passes every test ÔøΩ while completely ignoring what you agreed to build."
 
 ---
 
-### [0:20 ù 0:30] INTRODUCTION
+### [0:20 ÔøΩ 0:30] INTRODUCTION
 
 **Visual:** SpecDrift logo + tagline appears. Transition to live demo website.
 
 **Voiceover:**
-> "Meet SpecDrift ù the spec fidelity guard for agentic development."
+> "Meet SpecDrift ÔøΩ the spec fidelity guard for agentic development."
 
 ---
 
-### [0:30 ù 0:50] SIDE-BY-SIDE SETUP
+### [0:30 ÔøΩ 0:50] SIDE-BY-SIDE SETUP
 
-**Visual:** Demo page ù three panels visible. Point pointer to spec panel.
+**Visual:** Demo page ÔøΩ three panels visible. Point pointer to spec panel.
 
 **Voiceover:**
 > "Your spec says: implement JWT authentication with refresh tokens."
 
-**Visual:** Pointer moves to code panel ù shows session-based auth.
+**Visual:** Pointer moves to code panel ÔøΩ shows session-based auth.
 
 **Voiceover:**
 > "Your agent built session-based auth instead."
 
-**Visual:** Pointer moves to test panel ù `12/12 PASS`.
+**Visual:** Pointer moves to test panel ÔøΩ `12/12 PASS`.
 
 **Voiceover:**
 > "And all twelve tests pass."
@@ -74,7 +74,7 @@
 
 ---
 
-### [0:50 ù 1:10] WOW MOMENT ?
+### [0:50 ÔøΩ 1:10] WOW MOMENT ?
 
 **Visual:** Click "Run SpecDrift" button. Scan animation. Fidelity counter: 0 ? 61. Three CRITICAL drifts pulse red sequentially.
 
@@ -85,43 +85,43 @@
 
 ---
 
-### [1:10 ù 1:30] LIVE DEMO
+### [1:10 ÔøΩ 1:30] LIVE DEMO
 
 **Visual:** Full analysis completes. Scroll through drift details.
 
 **Voiceover:**
-> "SpecDrift parses your approved specification, scans the codebase, and reports exactly where implementation diverges from intent ù with a fidelity score from zero to one hundred."
+> "SpecDrift parses your approved specification, scans the codebase, and reports exactly where implementation diverges from intent ÔøΩ with a fidelity score from zero to one hundred."
 
 ---
 
-### [1:30 ù 1:50] HOW IT WORKS
+### [1:30 ÔøΩ 1:50] HOW IT WORKS
 
-**Visual:** Scroll to "How It Works" ù 3-step bento grid animates in.
+**Visual:** Scroll to "How It Works" ÔøΩ 3-step bento grid animates in.
 
 **Voiceover:**
 > "Three steps. Parse requirements from your spec. Scan the codebase for evidence. Report divergences with severity scoring."
 
 ---
 
-### [1:50 ù 2:10] KIRO WORKFLOW
+### [1:50 ÔøΩ 2:10] KIRO WORKFLOW
 
-**Visual:** Kiro workflow section ù screenshots of `.kiro/specs/`, spec-to-code, agent hooks.
+**Visual:** Kiro workflow section ÔøΩ screenshots of `.kiro/specs/`, spec-to-code, agent hooks.
 
 **Voiceover:**
 > "SpecDrift was built spec-first using Kiro. I wrote the complete MVP specification before any code, used spec-to-code to generate the engine, and configured agent hooks for pre-commit self-analysis. This project is a meta-demonstration of spec-driven development."
 
 ---
 
-### [2:10 ù 2:30] DOGFOODING
+### [2:10 ÔøΩ 2:30] DOGFOODING
 
-**Visual:** Terminal ù run `specdrift analyze --self`. Output shows fidelity 94%.
+**Visual:** Terminal ÔøΩ run `specdrift analyze --self`. Output shows fidelity 94%.
 
 **Voiceover:**
-> "We practice what we preach. SpecDrift analyzes its own repository against its own spec ù and we caught drifts during development before they shipped."
+> "We practice what we preach. SpecDrift analyzes its own repository against its own spec ÔøΩ and we caught drifts during development before they shipped."
 
 ---
 
-### [2:30 ù 2:50] CLOSE
+### [2:30 ÔøΩ 2:50] CLOSE
 
 **Visual:** Logo centered. URL appears below. Tagline.
 
@@ -136,7 +136,7 @@
 
 | Section | Tip |
 |---------|-----|
-| Hook | Record 3 takes ù pick most dramatic pause |
+| Hook | Record 3 takes ÔøΩ pick most dramatic pause |
 | Wow moment | Pre-run demo once to ensure smooth animation |
 | Kiro section | Have screenshots open in separate window |
 | Dogfooding | Pre-run `--self` to ensure good output |
@@ -159,11 +159,11 @@
 
 | Setting | Value |
 |---------|-------|
-| Title | SpecDrift ù Spec Fidelity Guard for Agentic Development \| Kiro Hackathon 2026 |
+| Title | SpecDrift ÔøΩ Spec Fidelity Guard for Agentic Development \| Kiro Hackathon 2026 |
 | Visibility | Unlisted |
 | Category | Science & Technology |
 | Tags | SpecDrift, Kiro, hackathon, spec-driven, agentic coding, AI development |
-| Thumbnail | Custom ù dark bg, fidelity counter "61%", SpecDrift logo |
+| Thumbnail | Custom ÔøΩ dark bg, fidelity counter "61%", SpecDrift logo |
 
 ---
 

@@ -1,4 +1,4 @@
-# Strategi Hackathon — SpecDrift
+# Strategi Hackathon ï¿½ SpecDrift
 
 > Dokumen strategis lengkap untuk memenangkan Ready, Spec, Ship Hackathon.
 
@@ -11,10 +11,10 @@
 | Hackathon | [Ready, Spec, Ship](https://codingagents.fyi/hackathon/kiro/) |
 | Sponsor | Kiro |
 | Host | John Crickett, Angie Jones, Gregor Ojstersek |
-| Prize pool | $9,600 — **hanya top 3** |
+| Prize pool | $9,600 ï¿½ **hanya top 3** |
 | Deadline | 23 Agustus 2026, 23:59 UTC |
 | Peserta | Solo, sudah submit Google Form |
-| Edisi | Pertama — **belum ada pemenang sebelumnya** |
+| Edisi | Pertama ï¿½ **belum ada pemenang sebelumnya** |
 | Baseline | [Code with Kiro 2025](https://kiro.devpost.com/project-gallery) (~10K peserta, 552 submission) |
 
 ### Perbedaan vs Kiro 2025
@@ -22,12 +22,12 @@
 | Aspek | Kiro 2025 (Devpost) | Ready Spec Ship 2026 |
 |-------|---------------------|----------------------|
 | Prize | $100K, 100 winners | $9.6K, **3 winners** |
-| Fokus | Breadth (banyak kategori) | **Depth** — harus top 3 overall |
+| Fokus | Breadth (banyak kategori) | **Depth** ï¿½ harus top 3 overall |
 | Tema | Open | **Spec to Ship** eksplisit |
 | Juri | AWS/Kiro panel | Coding agents thought leaders |
 | Competition | Sangat crowded | Lebih kecil, tapi bar lebih tinggi |
 
-**Implikasi:** Tidak cukup "bagus" — harus **memorable + on-theme + runnable**.
+**Implikasi:** Tidak cukup "bagus" ï¿½ harus **memorable + on-theme + runnable**.
 
 ---
 
@@ -35,7 +35,7 @@
 
 ### Elevator Pitch (15 detik)
 
-> "SpecDrift catches when your AI agent ships code that passes all tests but doesn't match your approved spec. Tests ask 'does it break?' — we ask 'does it match what you agreed to build?'"
+> "SpecDrift catches when your AI agent ships code that passes all tests but doesn't match your approved spec. Tests ask 'does it break?' ï¿½ we ask 'does it match what you agreed to build?'"
 
 ### Positioning Statement
 
@@ -45,7 +45,7 @@ who approve specs before implementation,
 SpecDrift is a spec fidelity analyzer
 that detects divergence between approved requirements and actual code.
 Unlike linters or test runners,
-SpecDrift validates intent — not just syntax.
+SpecDrift validates intent ï¿½ not just syntax.
 ```
 
 ### Differentiation vs Kompetitor
@@ -54,7 +54,7 @@ SpecDrift validates intent — not just syntax.
 |--------|-------|--------------|
 | KiroSpecGuard (Kiro 2025 winner) | Security bugs saat coding | Kita: **spec fidelity**, bukan security |
 | ESLint / Ruff | Code style & lint rules | Kita: **business requirements** dari spec |
-| Test suite | Runtime behavior | Kita: **intent match** — test bisa pass tapi salah spec |
+| Test suite | Runtime behavior | Kita: **intent match** ï¿½ test bisa pass tapi salah spec |
 | ChatGPT "review my code" | Generic feedback | Kita: **structured diff** spec vs implementation |
 
 ---
@@ -72,8 +72,8 @@ SpecDrift validates intent — not just syntax.
 ### Apa yang Akan Mereka Suka
 
 1. Proyek **literal manifestasi** tema "Spec to Ship"
-2. Demo **side-by-side** — spec vs code vs drift (BACKSTOP pattern)
-3. **Dogfooding** — tool menganalisis repo sendiri
+2. Demo **side-by-side** ï¿½ spec vs code vs drift (BACKSTOP pattern)
+3. **Dogfooding** ï¿½ tool menganalisis repo sendiri
 4. `.kiro/` directory dengan spec yang rapi
 5. README yang bisa diikuti juri tanpa tanya author
 
@@ -94,16 +94,16 @@ Target skor: **? 85/100**
 | Kriteria | Bobot | Target | Strategi |
 |----------|-------|--------|----------|
 | Application Quality | 40 | 34+ | Demo jalan, sample repo included, fidelity score akurat |
-| Kiro Usage | 20 | 18+ | Spec-first build, hooks, steering — dokumentasi dengan screenshot |
+| Kiro Usage | 20 | 18+ | Spec-first build, hooks, steering ï¿½ dokumentasi dengan screenshot |
 | Documentation | 20 | 16+ | README juri-friendly, testing instructions, architecture diagram |
 | Innovation & Potential | 15 | 12+ | CI plugin story, open-source, agent ecosystem fit |
-| Presentation | 5 | 4+ | Video 3 menit dengan wow moment di detik 45–90 |
+| Presentation | 5 | 4+ | Video 3 menit dengan wow moment di detik 45ï¿½90 |
 
 Detail mapping: [02-RUBRIC-MAP.md](./02-RUBRIC-MAP.md)
 
 ---
 
-## 5. DeadDrop Checklist — Score 6/6
+## 5. DeadDrop Checklist ï¿½ Score 6/6
 
 | # | Pertanyaan | SpecDrift |
 |---|------------|-----------|
@@ -112,15 +112,15 @@ Detail mapping: [02-RUBRIC-MAP.md](./02-RUBRIC-MAP.md)
 | 3 | Side-by-side comparison? | ? Spec panel vs Code panel vs Drift report |
 | 4 | Problem = 1 kalimat tanya? | ? "What happens when agent ships code that passes tests but not spec?" |
 | 5 | Sentuh criteria eksplisit? | ? "Spec" = bintang demo, bukan supporting role |
-| 6 | Nama = mekanisme jelas? | ? "Drift" from spec — 7/10 engineer bisa tebak |
+| 6 | Nama = mekanisme jelas? | ? "Drift" from spec ï¿½ 7/10 engineer bisa tebak |
 
 ---
 
-## 6. ChatGPT Test — LULUS
+## 6. ChatGPT Test ï¿½ LULUS
 
 | Pertanyaan | Jawaban |
 |------------|---------|
-| Bisa di-prompt ChatGPT dengan hasil setara? | **Tidak** — butuh repo access, spec parsing, codebase scan, structured scoring |
+| Bisa di-prompt ChatGPT dengan hasil setara? | **Tidak** ï¿½ butuh repo access, spec parsing, codebase scan, structured scoring |
 | Ada data proprietary? | Spec files + codebase structure = context spesifik |
 | Multi-step workflow? | Parse ? Extract requirements ? Scan code ? Match ? Score |
 | Feedback loop? | Pre-commit hook, CI integration story |
@@ -132,24 +132,24 @@ Detail mapping: [02-RUBRIC-MAP.md](./02-RUBRIC-MAP.md)
 ### Urutan Presentasi
 
 ```
-0:00  Hook — "12/12 tests pass. Spec fidelity: 61%. Would you ship?"
-0:15  Problem — side-by-side spec vs code (visual)
-0:45  Live demo — click "Run SpecDrift" ? instant report
-1:30  How it works — 3 step animation
-2:00  Kiro workflow — spec-to-code story (meta)
-2:45  Dogfooding — analyze own repo live
-3:15  Impact — before/after metrics
-3:45  Close — "Tests ask if it breaks. SpecDrift asks if it's what you agreed to build."
+0:00  Hook ï¿½ "12/12 tests pass. Spec fidelity: 61%. Would you ship?"
+0:15  Problem ï¿½ side-by-side spec vs code (visual)
+0:45  Live demo ï¿½ click "Run SpecDrift" ? instant report
+1:30  How it works ï¿½ 3 step animation
+2:00  Kiro workflow ï¿½ spec-to-code story (meta)
+2:45  Dogfooding ï¿½ analyze own repo live
+3:15  Impact ï¿½ before/after metrics
+3:45  Close ï¿½ "Tests ask if it breaks. SpecDrift asks if it's what you agreed to build."
 ```
 
 ### Wow Moment
 
-Juri melihat **kontras 180°** dalam satu layar:
+Juri melihat **kontras 180ï¿½** dalam satu layar:
 
 ```
-LEFT:  Approved Spec — "MUST use JWT auth"
-RIGHT: Agent Code  — session-only auth, tests: 12/12 PASS
-BOTTOM: SpecDrift   — "CRITICAL DRIFT: auth mechanism mismatch"
+LEFT:  Approved Spec ï¿½ "MUST use JWT auth"
+RIGHT: Agent Code  ï¿½ session-only auth, tests: 12/12 PASS
+BOTTOM: SpecDrift   ï¿½ "CRITICAL DRIFT: auth mechanism mismatch"
 ```
 
 ---
@@ -176,13 +176,13 @@ BOTTOM: SpecDrift   — "CRITICAL DRIFT: auth mechanism mismatch"
 |--------|-------------|----------|
 | KiroSpecGuard overlap perception | Medium | README section "How SpecDrift differs" |
 | Parser terlalu shallow | Medium | Demo dengan sample yang dirancang untuk drift jelas |
-| Frontend terlihat AI-generated | High | ATM method — custom palette, asymmetric layout |
-| Waktu habis sebelum submit | Medium | MVP scope ketat — 1 killer feature only |
+| Frontend terlihat AI-generated | High | ATM method ï¿½ custom palette, asymmetric layout |
+| Waktu habis sebelum submit | Medium | MVP scope ketat ï¿½ 1 killer feature only |
 | Juri tidak bisa run | Low | Zero-config demo + sample repos included |
 
 ---
 
-## 9. Scope MVP — Non-Negotiable vs Nice-to-Have
+## 9. Scope MVP ï¿½ Non-Negotiable vs Nice-to-Have
 
 ### WAJIB (Must Ship)
 
@@ -210,10 +210,10 @@ BOTTOM: SpecDrift   — "CRITICAL DRIFT: auth mechanism mismatch"
 ## 10. Narasi untuk Submission Form
 
 ### Project Title
-SpecDrift — Spec Fidelity Guard for Agentic Development
+SpecDrift ï¿½ Spec Fidelity Guard for Agentic Development
 
 ### Short Description (? 250 chars)
-Detects when AI agent code passes all tests but diverges from your approved spec. SpecDrift compares requirements to implementation and reports a Spec Fidelity Score — because green CI doesn't mean you shipped what you agreed to build.
+Detects when AI agent code passes all tests but diverges from your approved spec. SpecDrift compares requirements to implementation and reports a Spec Fidelity Score ï¿½ because green CI doesn't mean you shipped what you agreed to build.
 
 ### How Kiro Was Used (untuk form)
 1. Wrote complete MVP spec in `.kiro/specs/specdrift-mvp.md` before coding
@@ -230,12 +230,12 @@ Detects when AI agent code passes all tests but diverges from your approved spec
 |--------|-------|
 | 9 Lensa avg | 8.4/10 |
 | Rubrik estimasi | ~85/100 |
-| Win Index (good execution) | **18–28%** top 3 |
-| vs TestTheater | +6–8 poin |
-| vs MigrationTrap | +12–16 poin |
+| Win Index (good execution) | **18ï¿½28%** top 3 |
+| vs TestTheater | +6ï¿½8 poin |
+| vs MigrationTrap | +12ï¿½16 poin |
 
 Detail: [08-METRIK-KEMENANGAN.md](./08-METRIK-KEMENANGAN.md)
 
 ---
 
-*Strategi ini hidup — update setelah setiap milestone build.*
+*Strategi ini hidup ï¿½ update setelah setiap milestone build.*

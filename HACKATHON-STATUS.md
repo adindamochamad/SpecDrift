@@ -3,7 +3,7 @@
 > [Ready, Spec, Ship Hackathon 2026](https://codingagents.fyi/hackathon/kiro/) � Deadline **23 Agustus 2026, 23:59 UTC**
 
 **Verdict Stage 1:** GO SpecDrift (Win Index ~18�28%)
-**Stage saat ini:** 2 � Build & Deploy (Day 1 parser selesai)
+**Stage saat ini:** 2 — Build & Deploy (Day 4 API layer selesai, deploy config ready)
 
 ---
 
@@ -41,12 +41,12 @@
 
 | # | Item | Target Hari | Status |
 |---|------|-------------|--------|
-| 13 | Python engine (parser, scanner, differ) | Day 1�3 | parser ✅ |
-| 14 | CLI `specdrift analyze` | Day 3 | ? |
-| 15 | Sample naive-agent-repo | Day 2 | ? |
-| 16 | Golden report JSON | Day 2 | ? |
-| 17 | FastAPI `/analyze` | Day 4 | ? |
-| 18 | API deploy (Railway/Fly) | Day 4 | ? |
+| 13 | Python engine (parser, scanner, differ) | Day 1-3 | ✅ |
+| 14 | CLI `specdrift analyze` | Day 3 | ✅ |
+| 15 | Sample naive-agent-repo | Day 2 | ✅ |
+| 16 | Golden report JSON | Day 2 | ✅ |
+| 17 | FastAPI `/analyze` | Day 4 | ✅ |
+| 18 | API deploy (Railway/Fly) | Day 4 | ⏳ config ready |
 | 19 | Next.js demo website | Day 5�7 | ? |
 | 20 | Web deploy (Vercel) | Day 7 | ? |
 | 21 | Three.js hero | Day 7 | ? |
@@ -73,7 +73,49 @@
 
 ## Daily Log
 
-### 11 Agustus 2026
+### 14 Agustus 2026 — Day 4 ✅
+
+**Focus:** API Layer
+
+- `api/app/main.py` — FastAPI dengan GET `/health`, POST `/analyze`
+- `api/app/layanan.py` — orkestrasi engine + serialisasi JSON (cocok CLI `--format json`)
+- `api/app/config.py` — CORS via `CORS_ORIGINS`, sample `naive-agent` terdaftar
+- `api/Dockerfile` + `railway.toml` — siap deploy monorepo
+- Tests: `api/tests/test_api.py` — **7 pytest PASS** (golden match, <500ms, CORS)
+- **EOD check:** `curl POST /analyze` → fidelity 61%, duration ~3ms ✅
+
+**Next (Day 5):** Next.js demo panel, wire ke API
+
+### 13 Agustus 2026 — Day 3 ✅
+
+**Focus:** CLI + Engine Polish
+
+- `cli.py` — `--format json|table`, `--self` dogfooding, exit codes 0/1/2, severity warna
+- `differ.py` — test theater heuristics lengkap (assert True, mock/patch, impor modul hilang)
+- `differ.py` — mode `self` skip REQ-ENG-006/007, petunjuk MVP untuk evaluasi engine
+- `parser.py` — ekstraksi keyword lebih akurat (skip threshold 80%, cost factor bcrypt)
+- Tests: `test_cli.py`, `test_edge_cases.py` — **37 pytest PASS**
+- Coverage: parser 100%, scanner 91%, differ 87% (total 91%)
+- **EOD check:** `specdrift analyze --self` → Fidelity 100%, `analyze` sample → 61% ✅
+
+**Next (Day 4):** FastAPI `/analyze`, `/health`, deploy API
+
+### 12 Agustus 2026 — Day 2 ✅
+
+**Focus:** Scanner + Differ Core
+
+- `engine/specdrift/scanner.py` — walk direktori, indeks kata kunci, deteksi test files
+- `engine/specdrift/differ.py` — pattern-based drift (MUST/PROHIBITED/test theater), fidelity penalty
+- `engine/specdrift/analyze.py` — orkestrasi parser → scanner → differ
+- `engine/specdrift/cli.py` — minimal `specdrift analyze` (table + JSON)
+- `samples/naive-agent-repo/` — session auth, no rate limit, plaintext + test theater
+- `samples/golden-report.json` — expected output (61% fidelity, 3 critical)
+- Tests: `test_scanner.py`, `test_differ.py`, `test_integration.py` — **22 pytest PASS**
+- **EOD check:** `specdrift analyze --spec ... --repo ...` → Fidelity 61%, 3 CRITICAL ✅
+
+**Next (Day 3):** CLI polish (`--self`, rich table), test theater heuristics lengkap, coverage ≥80%
+
+### 11 Agustus 2026 — Day 1 ✅
 - Stage 1 complete � GO SpecDrift
 - Full context folder created at `/Users/mac/Development/SpecDrift/`
 - Git repo live: https://github.com/adindamochamad/SpecDrift
@@ -85,16 +127,23 @@
 ## Quick Commands (After Build)
 
 ```bash
-# Full demo
+# Full demo (butuh venv di engine/)
 ./scripts/demo.sh
 
 # CLI only
-cd engine && specdrift analyze \
+cd engine && source .venv/bin/activate
+specdrift analyze \
   --spec ../samples/approved-spec/requirements.md \
   --repo ../samples/naive-agent-repo
+# Expected: exit 1, Fidelity 61%, 3 CRITICAL drifts
 
-# Self-analysis
+# Self-analysis (Day 3 polish)
 specdrift analyze --self
+
+# API (Day 4)
+cd ../api
+uvicorn app.main:app --reload --port 8000
+# curl -X POST http://localhost:8000/analyze -H "Content-Type: application/json" -d '{"sample":"naive-agent"}'
 ```
 
 ---

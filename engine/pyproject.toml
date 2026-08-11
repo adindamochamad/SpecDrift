@@ -6,7 +6,12 @@ readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "MIT" }
 authors = [{ name = "Adinda Panca Mochamad" }]
-dependencies = []
+dependencies = [
+  "click>=8.1",
+]
+
+[project.scripts]
+specdrift = "specdrift.cli:main"
 
 [project.optional-dependencies]
 dev = ["pytest>=8.0", "pytest-cov>=4.0", "ruff>=0.4"]

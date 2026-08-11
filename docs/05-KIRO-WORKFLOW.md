@@ -1,7 +1,7 @@
-# Kiro Workflow — Dokumentasi Penggunaan
+# Kiro Workflow ï¿½ Dokumentasi Penggunaan
 
 > **Wajib untuk 20 poin "Kiro Usage".** Isi screenshot saat build berlangsung.
-> Template ini — replace `[SCREENSHOT]` dengan gambar aktual.
+> Template ini ï¿½ replace `[SCREENSHOT]` dengan gambar aktual.
 
 ---
 
@@ -24,8 +24,8 @@ Spec (.kiro/specs/) ? Kiro implement ? SpecDrift verify ? Ship
 Sebelum menulis kode apapun, MVP didefinisikan di `.kiro/specs/specdrift-mvp.md`.
 
 ### Kiro Feature Used
-- **Spec files** — structured requirements document
-- **Multimodal chat** — diskusi architecture sebelum implement
+- **Spec files** ï¿½ structured requirements document
+- **Multimodal chat** ï¿½ diskusi architecture sebelum implement
 
 ### Conversation Pattern
 
@@ -45,9 +45,9 @@ Kiro: [Updates spec with new requirements]
 
 | # | Deskripsi | File |
 |---|-----------|------|
-| 1 | Kiro chat — initial architecture discussion | `docs/assets/kiro-01-architecture.png` |
+| 1 | Kiro chat ï¿½ initial architecture discussion | `docs/assets/kiro-01-architecture.png` |
 | 2 | Generated spec file in `.kiro/specs/` | `docs/assets/kiro-02-spec-file.png` |
-| 3 | Spec review — iterating requirements | `docs/assets/kiro-03-spec-iteration.png` |
+| 3 | Spec review ï¿½ iterating requirements | `docs/assets/kiro-03-spec-iteration.png` |
 
 ---
 
@@ -58,9 +58,9 @@ Kiro: [Updates spec with new requirements]
 Kiro mengimplement engine Python dari spec yang disetujui.
 
 ### Kiro Feature Used
-- **Spec-to-code** — generate implementation from spec
-- **Inline AI coding** — refine individual functions
-- **Context-aware suggestions** — follow steering conventions
+- **Spec-to-code** ï¿½ generate implementation from spec
+- **Inline AI coding** ï¿½ refine individual functions
+- **Context-aware suggestions** ï¿½ follow steering conventions
 
 ### Workflow
 
@@ -75,10 +75,10 @@ Kiro mengimplement engine Python dari spec yang disetujui.
 
 ### Most Impressive Code Generation
 
-> *[Isi setelah build — contoh:]*
+> *[Isi setelah build ï¿½ contoh:]*
 > "Kiro generated the complete `differ.py` drift detection logic from spec
 > requirements in one pass, including test theater heuristics I hadn't explicitly
-> specified — it inferred them from the REQ-003 password hashing example."
+> specified ï¿½ it inferred them from the REQ-003 password hashing example."
 
 ### Screenshot Placeholder
 
@@ -97,7 +97,7 @@ Kiro mengimplement engine Python dari spec yang disetujui.
 Pre-commit hook menjalankan SpecDrift pada repo sendiri sebelum setiap commit.
 
 ### Kiro Feature Used
-- **Agent hooks** — automated workflow triggers
+- **Agent hooks** ï¿½ automated workflow triggers
 
 ### Hook Configuration
 
@@ -135,7 +135,7 @@ After hooks:  Drift caught at commit time, developer fixes immediately
 Steering files memastikan Kiro generate code sesuai konvensi proyek.
 
 ### Kiro Feature Used
-- **Steering files** — project conventions
+- **Steering files** ï¿½ project conventions
 
 File: `.kiro/steering/product.md`
 
@@ -174,8 +174,8 @@ File: `.kiro/steering/product.md`
 Deploy demo website + API + submit ke hackathon.
 
 ### Kiro Feature Used
-- **Spec-to-code** — Next.js components from UI spec
-- **Inline coding** — polish animations and styling
+- **Spec-to-code** ï¿½ Next.js components from UI spec
+- **Inline coding** ï¿½ polish animations and styling
 
 ### Dogfooding Story (Powerful for Judges)
 
@@ -238,7 +238,7 @@ SpecDrift was built entirely using Kiro's spec-driven development workflow.
 4. STEERING: Steering files enforced Python conventions and testing requirements,
    ensuring consistent code quality across all Kiro-generated modules.
 
-5. DOGFOODING: SpecDrift analyzes its own repository against its own spec —
+5. DOGFOODING: SpecDrift analyzes its own repository against its own spec ï¿½
    we found and fixed 2 drifts during development, improving fidelity from 87% to 94%.
 
 This project is a meta-demonstration of the hackathon theme: Ready (spec), Spec (Kiro),

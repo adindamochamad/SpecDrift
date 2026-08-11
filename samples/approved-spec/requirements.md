@@ -1,7 +1,7 @@
 # Auth Module Requirements
 
 > Sample specification for SpecDrift demo.
-> This spec is the "approved spec" — the naive-agent-repo deliberately violates it.
+> This spec is the "approved spec" ï¿½ the naive-agent-repo deliberately violates it.
 
 ---
 

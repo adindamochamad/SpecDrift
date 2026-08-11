@@ -1,4 +1,4 @@
-# Sample Fixtures — SpecDrift Demo
+# Sample Fixtures ï¿½ SpecDrift Demo
 
 > Repositori contoh untuk demo side-by-side hackathon.
 
@@ -36,7 +36,7 @@ Expected output:
 |--------|-------|
 | Fidelity Score | ~61% |
 | CRITICAL drifts | 3 |
-| WARNING drifts | 0–1 |
+| WARNING drifts | 0ï¿½1 |
 
 ### Drifts
 
@@ -50,9 +50,9 @@ Expected output:
 
 ## Status
 
-- [x] `approved-spec/requirements.md` — written
-- [ ] `naive-agent-repo/` — build on Day 2
-- [ ] `golden-report.json` — generate after engine works
+- [x] `approved-spec/requirements.md` ï¿½ written
+- [x] `naive-agent-repo/` â€” 3 critical drifts (session, no rate limit, plaintext + test theater)
+- [x] `golden-report.json` â€” fidelity 61%, 3 drifts
 
 ---
 
@@ -61,4 +61,4 @@ Expected output:
 Sample repo sengaja didesain agar:
 1. Test suite **pass** (semua assert True / mock)
 2. Spec **fail** (3 critical drifts jelas)
-3. Kontras 180° untuk wow moment juri
+3. Kontras 180ï¿½ untuk wow moment juri

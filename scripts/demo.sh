@@ -6,19 +6,29 @@ ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$ROOT"
 
 echo "??????????????????????????????????????????"
-echo "  SpecDrift — End-to-End Demo"
+echo "  SpecDrift ï¿½ End-to-End Demo"
 echo "??????????????????????????????????????????"
 echo ""
 
-# --- Engine install ---
+# --- Engine + API install ---
 echo "? Installing engine..."
 cd engine
+pip install -e ".[dev]" -q
+cd "$ROOT"
+
+echo "? Installing API..."
+cd api
 pip install -e ".[dev]" -q
 cd "$ROOT"
 
 # --- Run tests ---
 echo "? Running engine tests..."
 cd engine
+pytest tests/ -v --tb=short
+cd "$ROOT"
+
+echo "? Running API tests..."
+cd api
 pytest tests/ -v --tb=short
 cd "$ROOT"
 
@@ -50,7 +60,7 @@ if curl -sf "${SPECDRIFT_API_URL:-http://localhost:8000}/health" > /dev/null 2>&
     -d '{"sample": "naive-agent"}' | python3 -m json.tool
 else
   echo ""
-  echo "? API not running (optional — start with: cd api && uvicorn app.main:app)"
+  echo "? API not running (optional ï¿½ start with: cd api && uvicorn app.main:app)"
 fi
 
 echo ""

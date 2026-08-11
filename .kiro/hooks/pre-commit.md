@@ -48,7 +48,7 @@ Run: specdrift analyze --self --format table
 ## On Success
 
 ```
-? SpecDrift self-check passed — Fidelity: 94%
+? SpecDrift self-check passed ï¿½ Fidelity: 94%
 ```
 
 ---

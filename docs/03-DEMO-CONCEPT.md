@@ -1,4 +1,4 @@
-# Demo Concept — Side-by-Side SpecDrift
+# Demo Concept ï¿½ Side-by-Side SpecDrift
 
 > Spesifikasi lengkap demo visual untuk juri dan video submission.
 
@@ -19,7 +19,7 @@ Juri arrives ? sees "12/12 tests PASS" ? feels safe
 
 ## 2. Side-by-Side Layout
 
-### Desktop (Primary — Juri Experience)
+### Desktop (Primary ï¿½ Juri Experience)
 
 ```
 ??????????????????????????????????????????????????????????????????????????
@@ -77,7 +77,7 @@ Juri arrives ? sees "12/12 tests PASS" ? feels safe
 ?  [Screenshots of .kiro/specs/ and agent conversation]                 ?
 ?                                                                        ?
 ??????????????????????????????????????????????????????????????????????????
-?  IMPACT — Before vs After                                              ?
+?  IMPACT ï¿½ Before vs After                                              ?
 ?  ?????????????????????????????????????????????                        ?
 ?  ?  WITHOUT SpecDrift  ?  WITH SpecDrift     ?                        ?
 ?  ?  Ship on green CI   ?  Fidelity gate      ?                        ?
@@ -87,13 +87,13 @@ Juri arrives ? sees "12/12 tests PASS" ? feels safe
 ?  ?????????????????????????????????????????????                        ?
 ?                                                                        ?
 ??????????????????????????????????????????????????????????????????????????
-?  FOOTER: GitHub · Built with Kiro · MIT · Hackathon 2026              ?
+?  FOOTER: GitHub ï¿½ Built with Kiro ï¿½ MIT ï¿½ Hackathon 2026              ?
 ??????????????????????????????????????????????????????????????????????????
 ```
 
 ---
 
-## 3. Wow Moment — Spesifikasi Teknis
+## 3. Wow Moment ï¿½ Spesifikasi Teknis
 
 ### Trigger
 Juri klik **"Run SpecDrift"** atau video mencapai detik 0:45
@@ -104,10 +104,10 @@ Juri klik **"Run SpecDrift"** atau video mencapai detik 0:45
 t=0.0s  Button press ? subtle ripple animation
 t=0.3s  Scan line sweeps across code panel (left to right)
 t=0.8s  Fidelity counter animates: 0% ? 61% (ease-out)
-t=1.2s  First CRITICAL drift highlight — red pulse on REQ-001
-t=1.6s  Second CRITICAL drift — REQ-002
-t=2.0s  Third CRITICAL — REQ-003 with "test theater" label
-t=2.5s  Bottom banner: "Tests: 12/12 PASS — Would you ship this?"
+t=1.2s  First CRITICAL drift highlight ï¿½ red pulse on REQ-001
+t=1.6s  Second CRITICAL drift ï¿½ REQ-002
+t=2.0s  Third CRITICAL ï¿½ REQ-003 with "test theater" label
+t=2.5s  Bottom banner: "Tests: 12/12 PASS ï¿½ Would you ship this?"
 t=3.0s  Hold for juri reaction
 ```
 
@@ -121,7 +121,7 @@ t=3.0s  Hold for juri reaction
 
 ---
 
-## 4. Sample Data — naive-agent-repo
+## 4. Sample Data ï¿½ naive-agent-repo
 
 ### Spec File: `samples/approved-spec/requirements.md`
 
@@ -197,7 +197,7 @@ naive-agent-repo/
 ### Mode A: Live Web (Primary)
 - Pre-loaded sample repo
 - One-click "Run SpecDrift"
-- No upload required — zero friction for judges
+- No upload required ï¿½ zero friction for judges
 
 ### Mode B: CLI (Technical Judges)
 ```bash
@@ -233,11 +233,11 @@ All functionality preserved, animations simplified
 | 0:20 | Spec panel highlights REQ-001 | "Your spec says JWT." |
 | 0:25 | Code panel shows session auth | "Your agent built session auth." |
 | 0:30 | Tests show 12/12 pass | "And all tests pass." |
-| 0:35 | Pause — silence | *beat* |
+| 0:35 | Pause ï¿½ silence | *beat* |
 | 0:40 | SpecDrift report appears | "SpecDrift catches what CI can't." |
-| 0:45 | **WOW MOMENT** — 3 drifts pulse | "Three critical drifts. Would you ship?" |
+| 0:45 | **WOW MOMENT** ï¿½ 3 drifts pulse | "Three critical drifts. Would you ship?" |
 | 1:00 | Click Run SpecDrift live | "Watch it work." |
-| 1:30 | How it works — 3 steps | "Parse. Scan. Report." |
+| 1:30 | How it works ï¿½ 3 steps | "Parse. Scan. Report." |
 | 2:00 | Kiro workflow screenshots | "Built spec-first with Kiro." |
 | 2:30 | Dogfooding `--self` | "We analyze our own repo." |
 | 2:50 | Logo + URL | "SpecDrift. Tests ask if it breaks. We ask if it's what you agreed to build." |
@@ -248,8 +248,8 @@ All functionality preserved, animations simplified
 
 Target quotes:
 
-1. *"Tool that catches when your agent is confident but wrong — and CI is green."*
-2. *"Spec fidelity score — why didn't anyone build this before?"*
+1. *"Tool that catches when your agent is confident but wrong ï¿½ and CI is green."*
+2. *"Spec fidelity score ï¿½ why didn't anyone build this before?"*
 3. *"They literally built the hackathon theme as a product."*
 
 ---

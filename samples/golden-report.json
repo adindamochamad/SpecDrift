@@ -1,0 +1,41 @@
+{
+  "fidelity_score": 61,
+  "requirements_checked": 4,
+  "requirements_matched": 1,
+  "metode": "pattern_v1",
+  "drifts": [
+    {
+      "requirement_id": "REQ-001",
+      "severity": "critical",
+      "spec_mengatakan": "Authentication Mechanism [TERLARANG: session, session-based, session-based authentication]",
+      "kode_menunjukkan": "Pola terlarang ditemukan: session, session-based, session-based authentication",
+      "confidence": 0.92,
+      "berkas_terkait": [
+        "api/routes.py",
+        "auth/session.py",
+        "tests/test_auth.py"
+      ]
+    },
+    {
+      "requirement_id": "REQ-002",
+      "severity": "critical",
+      "spec_mengatakan": "Rate Limiting [HARUS: 100, 429, http status 429, rate limiting]",
+      "kode_menunjukkan": "Keyword tidak ditemukan: 100, 429, http status 429",
+      "confidence": 0.85,
+      "berkas_terkait": [
+        "api/routes.py"
+      ]
+    },
+    {
+      "requirement_id": "REQ-003",
+      "severity": "critical",
+      "spec_mengatakan": "Password Hashing [TERLARANG: plaintext, plaintext password storage]",
+      "kode_menunjukkan": "Pola terlarang ditemukan: plaintext, plaintext password storage; Test theater: assert True / mock tanpa cek bcrypt di tests/test_auth.py",
+      "confidence": 0.92,
+      "berkas_terkait": [
+        "auth/password.py",
+        "tests/test_auth.py"
+      ]
+    }
+  ]
+}
