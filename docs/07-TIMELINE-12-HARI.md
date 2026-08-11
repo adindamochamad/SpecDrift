@@ -1,0 +1,242 @@
+# Timeline 12 Hari ù SpecDrift
+
+> **11 Agustus ? 23 Agustus 2026** (deadline 23:59 UTC ? 24 Agust 06:59 WIB)
+
+---
+
+## Overview
+
+```
+Week 1 (Aug 11-17): ENGINE + API + SAMPLES
+Week 2 (Aug 18-23): WEB + DOCS + VIDEO + SUBMIT
+```
+
+---
+
+## Hari 1 ù Senin, 11 Agustus ?
+
+**Focus:** Setup + Engine Foundation
+
+| Task | Output | Status |
+|------|--------|--------|
+| Buat folder SpecDrift + docs strategi | `/SpecDrift/` complete context | ? |
+| Init Python engine project | `engine/pyproject.toml` | ? |
+| Implement `parser.py` | Parse markdown ? requirements | ? |
+| Sample spec file | `samples/approved-spec/requirements.md` | ? |
+| Unit tests parser | `engine/tests/test_parser.py` | ? |
+
+**End of day check:** `pytest tests/test_parser.py -v` passes
+
+---
+
+## Hari 2 ù Selasa, 12 Agustus
+
+**Focus:** Scanner + Differ Core
+
+| Task | Output |
+|------|--------|
+| Implement `scanner.py` | Codebase walk + keyword index |
+| Implement `differ.py` v1 | Pattern-based drift detection |
+| Create naive-agent-repo sample | 3+ deliberate drifts |
+| Golden report JSON | `samples/golden-report.json` |
+| Integration test | analyze naive-agent ? matches golden |
+
+**End of day check:** `specdrift analyze --spec ... --repo ...` prints drift report
+
+---
+
+## Hari 3 ù Rabu, 13 Agustus
+
+**Focus:** CLI + Engine Polish
+
+| Task | Output |
+|------|--------|
+| Implement `cli.py` | click CLI with --format json/table |
+| `--self` command | Dogfooding analysis |
+| Test theater heuristics | Detect assert True, mock patterns |
+| Fidelity score algorithm | Weighted scoring 0-100 |
+| Engine test coverage ? 80% | pytest --cov report |
+
+**End of day check:** CLI works end-to-end, tests green
+
+---
+
+## Hari 4 ù Kamis, 14 Agustus
+
+**Focus:** API Layer
+
+| Task | Output |
+|------|--------|
+| FastAPI project setup | `api/app/main.py` |
+| POST `/analyze` endpoint | Returns golden report for sample |
+| GET `/health` | Health check |
+| CORS config | Allow web origin |
+| API tests | pytest api tests |
+| Deploy API to Railway/Fly.io | Live API URL |
+
+**End of day check:** `curl POST /analyze` returns JSON in < 500ms
+
+---
+
+## Hari 5 ù Jumat, 15 Agustus
+
+**Focus:** Web ù Foundation + Demo Panel
+
+| Task | Output |
+|------|--------|
+| Next.js 15 project init | `web/` with App Router |
+| Design tokens in globals.css | Custom palette from ATM doc |
+| Font setup | Instrument Serif + Geist |
+| SideBySideDemo component | 3-panel layout (static data first) |
+| Wire to API | "Run SpecDrift" button fetches /analyze |
+| Fidelity counter animation | 0 ? 61 animated |
+
+**End of day check:** Demo panel works locally with live API data
+
+---
+
+## Hari 6 ù Sabtu, 16 Agustus
+
+**Focus:** Web ù Hero + Sections
+
+| Task | Output |
+|------|--------|
+| Hero section | Headline + gradient mesh bg |
+| HowItWorks bento grid | 3-step visual |
+| Impact comparison section | Before/after |
+| KiroWorkflow section | Timeline + screenshot placeholders |
+| Footer | GitHub link, MIT, Kiro badge |
+| Responsive mobile pass | Vertical stack demo panels |
+
+**End of day check:** Full page scrollable, all sections present
+
+---
+
+## Hari 7 ù Minggu, 17 Agustus
+
+**Focus:** Web ù Polish + Three.js
+
+| Task | Output |
+|------|--------|
+| Three.js hero scene | SpecDriftScene (document drift visual) |
+| Drift highlight animations | Sequential pulse on CRITICAL items |
+| Scan line loading state | Custom loader |
+| Custom crosshair pointer in demo section | Crosshair |
+| Lenis smooth scroll | Premium scroll feel |
+| Deploy web to Vercel | Live demo URL |
+
+**End of day check:** Live URL accessible, demo works on production
+
+---
+
+## ?? BUFFER DAY ù Senin, 18 Agustus
+
+**Focus:** Integration + Bug Fixes
+
+| Task | Output |
+|------|--------|
+| End-to-end test on production | All 3 demo modes work |
+| `./scripts/demo.sh` | One-command demo for judges |
+| Fix any production bugs | Stable demo |
+| Lighthouse audit | Performance ? 85 |
+| Mobile testing | iPhone + Android check |
+
+---
+
+## Hari 9 ù Selasa, 19 Agustus
+
+**Focus:** Kiro Documentation
+
+| Task | Output |
+|------|--------|
+| `.kiro/specs/specdrift-mvp.md` | Final spec file |
+| `.kiro/steering/product.md` | Steering conventions |
+| `.kiro/hooks/pre-commit.md` | Hook documentation |
+| Kiro workflow screenshots | Min 5 in docs/assets/ |
+| Update README "How Kiro Was Used" | Complete section |
+| Dogfooding run + screenshot | --self output |
+
+---
+
+## Hari 10 ù Rabu, 20 Agustus
+
+**Focus:** Documentation + Architecture
+
+| Task | Output |
+|------|--------|
+| Architecture diagram | docs/assets/architecture.png |
+| README polish (juri-facing) | Testing instructions verified |
+| API docs (OpenAPI) | /docs endpoint |
+| HACKATHON-STATUS.md update | All checkboxes |
+| GitHub repo public | Clean commit history |
+
+---
+
+## Hari 11 ù Kamis, 21 Agustus
+
+**Focus:** Demo Video
+
+| Task | Output |
+|------|--------|
+| Record screen capture | Demo flow + CLI + dogfooding |
+| Voiceover recording | Follow 10-VIDEO-SCRIPT.md |
+| Edit to ? 3 minutes | YouTube upload (unlisted) |
+| Thumbnail | Custom, not generic |
+
+---
+
+## Hari 12 ù Jumat, 22 Agustus
+
+**Focus:** Submit + Final QA
+
+| Task | Output |
+|------|--------|
+| Fresh clone test | New machine simulation |
+| Submission checklist | 09-SUBMISSION-CHECKLIST.md all ? |
+| Google Form submit | Repo + video + details |
+| Discord #hackathon announce | Optional |
+| Buffer for fixes | Last-minute bugs |
+
+---
+
+## Hari 13 ù BUFFER ù Sabtu, 23 Agustus
+
+**Deadline day.** Only emergency fixes. Submit before 23:59 UTC.
+
+---
+
+## Daily Standup Template
+
+```markdown
+## SpecDrift ù [DATE]
+
+### Yesterday
+- 
+
+### Today
+- 
+
+### Blockers
+- 
+
+### Rubric self-score update
+- App Quality: /40
+- Kiro Usage: /20
+- Docs: /20
+- Innovation: /15
+- Presentation: /5
+- TOTAL: /100
+```
+
+---
+
+## Cut List (If Behind Schedule)
+
+Priority order ù cut from bottom:
+
+1. ~~Three.js hero~~ ? static SVG
+2. ~~Custom crosshair pointer~~ ? default
+3. ~~Lenis smooth scroll~~ ? native scroll
+4. ~~Upload via web~~ ? pre-loaded samples only
+5. ~~GitHub Action story~~ ? README mention only
+6. **NEVER CUT:** Engine, CLI, sample repo, demo panel, README, video, `.kiro/`
