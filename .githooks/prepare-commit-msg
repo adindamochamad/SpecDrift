@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+# Hapus trailer attribution Cursor dari pesan commit sebelum commit final.
+# Dipanggil otomatis via core.hooksPath = .githooks
+
+MSG_FILE="$1"
+
+# Hapus baris attribution Cursor (case-insensitive)
+grep -viE '^(Co-authored-by: Cursor|Made-with: Cursor|Made-with Cursor)' "$MSG_FILE" > "${MSG_FILE}.tmp" \
+  && mv "${MSG_FILE}.tmp" "$MSG_FILE"
+
+# Bersihkan baris kosong berlebih di akhir pesan
+sed -i '' -e :a -e '/^\n*$/{$d;N;ba' -e '}' "$MSG_FILE" 2>/dev/null \
+  || sed -i -e :a -e '/^\n*$/{$d;N;ba' -e '}' "$MSG_FILE"
