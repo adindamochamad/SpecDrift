@@ -1,9 +1,9 @@
-# SpecDrift — Hackathon Status
+# SpecDrift ï¿½ Hackathon Status
 
-> [Ready, Spec, Ship Hackathon 2026](https://codingagents.fyi/hackathon/kiro/) — Deadline **23 Agustus 2026, 23:59 UTC**
+> [Ready, Spec, Ship Hackathon 2026](https://codingagents.fyi/hackathon/kiro/) ï¿½ Deadline **23 Agustus 2026, 23:59 UTC**
 
-**Verdict Stage 1:** GO SpecDrift (Win Index ~18–28%)
-**Stage saat ini:** 2 — Build & Deploy (docs selesai, coding belum)
+**Verdict Stage 1:** GO SpecDrift (Win Index ~18ï¿½28%)
+**Stage saat ini:** 2 ï¿½ Build & Deploy (docs selesai, coding belum)
 
 ---
 
@@ -20,7 +20,7 @@
 
 ## Progress Checklist
 
-### Selesai — Stage 1 (Ideation)
+### Selesai ï¿½ Stage 1 (Ideation)
 
 | # | Item | Bukti |
 |---|------|-------|
@@ -37,24 +37,24 @@
 | 11 | `.kiro/specs/specdrift-mvp.md` | 10 requirements |
 | 12 | Google Form registrasi | User confirmed |
 
-### Belum — Stage 2 (Build)
+### Belum ï¿½ Stage 2 (Build)
 
 | # | Item | Target Hari | Status |
 |---|------|-------------|--------|
-| 13 | Python engine (parser, scanner, differ) | Day 1–3 | ? |
+| 13 | Python engine (parser, scanner, differ) | Day 1ï¿½3 | ? |
 | 14 | CLI `specdrift analyze` | Day 3 | ? |
 | 15 | Sample naive-agent-repo | Day 2 | ? |
 | 16 | Golden report JSON | Day 2 | ? |
 | 17 | FastAPI `/analyze` | Day 4 | ? |
 | 18 | API deploy (Railway/Fly) | Day 4 | ? |
-| 19 | Next.js demo website | Day 5–7 | ? |
+| 19 | Next.js demo website | Day 5ï¿½7 | ? |
 | 20 | Web deploy (Vercel) | Day 7 | ? |
 | 21 | Three.js hero | Day 7 | ? |
 | 22 | Kiro workflow screenshots | Day 9 | ? |
 | 23 | Architecture diagram | Day 10 | ? |
 | 24 | Demo video ? 3 min | Day 11 | ? |
 | 25 | Fresh clone test | Day 12 | ? |
-| 26 | Google Form submit | Day 12–13 | ? |
+| 26 | Google Form submit | Day 12ï¿½13 | ? |
 
 ---
 
@@ -74,7 +74,7 @@
 ## Daily Log
 
 ### 11 Agustus 2026
-- Stage 1 complete — GO SpecDrift
+- Stage 1 complete ï¿½ GO SpecDrift
 - Full context folder created at `/Users/mac/Development/SpecDrift/`
 - Next: Build Python engine (Day 1 tasks)
 
@@ -101,7 +101,7 @@ specdrift analyze --self
 
 | Blocker | Status | Action |
 |---------|--------|--------|
-| None currently | — | — |
+| None currently | ï¿½ | ï¿½ |
 
 ---
 

@@ -1,4 +1,4 @@
-# Timeline 12 Hari ù SpecDrift
+# Timeline 12 Hari ÔøΩ SpecDrift
 
 > **11 Agustus ? 23 Agustus 2026** (deadline 23:59 UTC ? 24 Agust 06:59 WIB)
 
@@ -13,23 +13,23 @@ Week 2 (Aug 18-23): WEB + DOCS + VIDEO + SUBMIT
 
 ---
 
-## Hari 1 ù Senin, 11 Agustus ?
+## Hari 1 ÔøΩ Senin, 11 Agustus ?
 
 **Focus:** Setup + Engine Foundation
 
 | Task | Output | Status |
 |------|--------|--------|
 | Buat folder SpecDrift + docs strategi | `/SpecDrift/` complete context | ? |
-| Init Python engine project | `engine/pyproject.toml` | ? |
-| Implement `parser.py` | Parse markdown ? requirements | ? |
-| Sample spec file | `samples/approved-spec/requirements.md` | ? |
-| Unit tests parser | `engine/tests/test_parser.py` | ? |
+| Init Python engine project | `engine/pyproject.toml` | ‚úÖ |
+| Implement `parser.py` | Parse markdown ‚Üí requirements | ‚úÖ |
+| Sample spec file | `samples/approved-spec/requirements.md` | ‚úÖ |
+| Unit tests parser | `engine/tests/test_parser.py` | ‚úÖ |
 
 **End of day check:** `pytest tests/test_parser.py -v` passes
 
 ---
 
-## Hari 2 ù Selasa, 12 Agustus
+## Hari 2 ÔøΩ Selasa, 12 Agustus
 
 **Focus:** Scanner + Differ Core
 
@@ -45,7 +45,7 @@ Week 2 (Aug 18-23): WEB + DOCS + VIDEO + SUBMIT
 
 ---
 
-## Hari 3 ù Rabu, 13 Agustus
+## Hari 3 ÔøΩ Rabu, 13 Agustus
 
 **Focus:** CLI + Engine Polish
 
@@ -61,7 +61,7 @@ Week 2 (Aug 18-23): WEB + DOCS + VIDEO + SUBMIT
 
 ---
 
-## Hari 4 ù Kamis, 14 Agustus
+## Hari 4 ÔøΩ Kamis, 14 Agustus
 
 **Focus:** API Layer
 
@@ -78,9 +78,9 @@ Week 2 (Aug 18-23): WEB + DOCS + VIDEO + SUBMIT
 
 ---
 
-## Hari 5 ù Jumat, 15 Agustus
+## Hari 5 ÔøΩ Jumat, 15 Agustus
 
-**Focus:** Web ù Foundation + Demo Panel
+**Focus:** Web ÔøΩ Foundation + Demo Panel
 
 | Task | Output |
 |------|--------|
@@ -95,9 +95,9 @@ Week 2 (Aug 18-23): WEB + DOCS + VIDEO + SUBMIT
 
 ---
 
-## Hari 6 ù Sabtu, 16 Agustus
+## Hari 6 ÔøΩ Sabtu, 16 Agustus
 
-**Focus:** Web ù Hero + Sections
+**Focus:** Web ÔøΩ Hero + Sections
 
 | Task | Output |
 |------|--------|
@@ -112,9 +112,9 @@ Week 2 (Aug 18-23): WEB + DOCS + VIDEO + SUBMIT
 
 ---
 
-## Hari 7 ù Minggu, 17 Agustus
+## Hari 7 ÔøΩ Minggu, 17 Agustus
 
-**Focus:** Web ù Polish + Three.js
+**Focus:** Web ÔøΩ Polish + Three.js
 
 | Task | Output |
 |------|--------|
@@ -129,7 +129,7 @@ Week 2 (Aug 18-23): WEB + DOCS + VIDEO + SUBMIT
 
 ---
 
-## ?? BUFFER DAY ù Senin, 18 Agustus
+## ?? BUFFER DAY ÔøΩ Senin, 18 Agustus
 
 **Focus:** Integration + Bug Fixes
 
@@ -143,7 +143,7 @@ Week 2 (Aug 18-23): WEB + DOCS + VIDEO + SUBMIT
 
 ---
 
-## Hari 9 ù Selasa, 19 Agustus
+## Hari 9 ÔøΩ Selasa, 19 Agustus
 
 **Focus:** Kiro Documentation
 
@@ -158,7 +158,7 @@ Week 2 (Aug 18-23): WEB + DOCS + VIDEO + SUBMIT
 
 ---
 
-## Hari 10 ù Rabu, 20 Agustus
+## Hari 10 ÔøΩ Rabu, 20 Agustus
 
 **Focus:** Documentation + Architecture
 
@@ -172,7 +172,7 @@ Week 2 (Aug 18-23): WEB + DOCS + VIDEO + SUBMIT
 
 ---
 
-## Hari 11 ù Kamis, 21 Agustus
+## Hari 11 ÔøΩ Kamis, 21 Agustus
 
 **Focus:** Demo Video
 
@@ -185,7 +185,7 @@ Week 2 (Aug 18-23): WEB + DOCS + VIDEO + SUBMIT
 
 ---
 
-## Hari 12 ù Jumat, 22 Agustus
+## Hari 12 ÔøΩ Jumat, 22 Agustus
 
 **Focus:** Submit + Final QA
 
@@ -199,7 +199,7 @@ Week 2 (Aug 18-23): WEB + DOCS + VIDEO + SUBMIT
 
 ---
 
-## Hari 13 ù BUFFER ù Sabtu, 23 Agustus
+## Hari 13 ÔøΩ BUFFER ÔøΩ Sabtu, 23 Agustus
 
 **Deadline day.** Only emergency fixes. Submit before 23:59 UTC.
 
@@ -208,7 +208,7 @@ Week 2 (Aug 18-23): WEB + DOCS + VIDEO + SUBMIT
 ## Daily Standup Template
 
 ```markdown
-## SpecDrift ù [DATE]
+## SpecDrift ÔøΩ [DATE]
 
 ### Yesterday
 - 
@@ -232,7 +232,7 @@ Week 2 (Aug 18-23): WEB + DOCS + VIDEO + SUBMIT
 
 ## Cut List (If Behind Schedule)
 
-Priority order ù cut from bottom:
+Priority order ÔøΩ cut from bottom:
 
 1. ~~Three.js hero~~ ? static SVG
 2. ~~Custom crosshair pointer~~ ? default
