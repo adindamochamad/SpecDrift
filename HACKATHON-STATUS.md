@@ -3,7 +3,7 @@
 > [Ready, Spec, Ship Hackathon 2026](https://codingagents.fyi/hackathon/kiro/) � Deadline **23 Agustus 2026, 23:59 UTC**
 
 **Verdict Stage 1:** GO SpecDrift (Win Index ~18�28%)
-**Stage saat ini:** 2 � Build & Deploy (docs selesai, coding belum)
+**Stage saat ini:** 2 � Build & Deploy (Day 1 parser selesai)
 
 ---
 
@@ -41,7 +41,7 @@
 
 | # | Item | Target Hari | Status |
 |---|------|-------------|--------|
-| 13 | Python engine (parser, scanner, differ) | Day 1�3 | ? |
+| 13 | Python engine (parser, scanner, differ) | Day 1�3 | parser ✅ |
 | 14 | CLI `specdrift analyze` | Day 3 | ? |
 | 15 | Sample naive-agent-repo | Day 2 | ? |
 | 16 | Golden report JSON | Day 2 | ? |
@@ -76,7 +76,9 @@
 ### 11 Agustus 2026
 - Stage 1 complete � GO SpecDrift
 - Full context folder created at `/Users/mac/Development/SpecDrift/`
-- Next: Build Python engine (Day 1 tasks)
+- Git repo live: https://github.com/adindamochamad/SpecDrift
+- Git hooks + attribution rule installed
+- **Day 1 EOD:** engine/ init, parser.py + 10 unit tests PASS
 
 ---
 
