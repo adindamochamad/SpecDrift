@@ -190,7 +190,11 @@ export function DemoBersebelahan({ utama = false }: PropsDemoBersebelahan) {
           kelasBadge="badge-pass"
         />
 
-        <div className="panel-kode panel-laporan">
+        <div
+          className={`panel-kode panel-laporan ${
+            status === "selesai" ? "panel-laporan--selesai" : ""
+          }`}
+        >
           <header className="panel-header panel-header--chrome">
             <div className="panel-chrome-dots" aria-hidden="true">
               <span className="chrome-dot chrome-dot--merah" />

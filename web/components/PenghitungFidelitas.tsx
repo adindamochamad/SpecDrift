@@ -8,7 +8,11 @@ interface PropsPenghitungFidelitas {
   className?: string;
 }
 
-/** Animasi counter 0 → nilai target dengan ease-out expo */
+// Geometri ring — radius 22, keliling ~138.23
+const RADIUS = 22;
+const KELILING = 2 * Math.PI * RADIUS;
+
+/** Animasi counter + ring gauge 0 → nilai target dengan ease-out expo */
 export function PenghitungFidelitas({
   nilaiTarget,
   sedangAnimasi,
@@ -23,7 +27,7 @@ export function PenghitungFidelitas({
       return;
     }
 
-    const durasiMs = 800;
+    const durasiMs = 900;
     const waktuMulai = performance.now();
 
     const langkah = (waktuSekarang: number) => {
@@ -46,6 +50,8 @@ export function PenghitungFidelitas({
     };
   }, [sedangAnimasi, nilaiTarget]);
 
+  const aktif = sedangAnimasi || nilaiTampil > 0;
+
   const warnaSkor =
     nilaiTampil >= 85
       ? "var(--accent-green)"
@@ -53,15 +59,45 @@ export function PenghitungFidelitas({
         ? "var(--accent-amber)"
         : "var(--accent-red)";
 
+  // Offset ring — makin tinggi skor, makin penuh
+  const offset = KELILING - (nilaiTampil / 100) * KELILING;
+
   return (
     <div className={`fidelity-counter ${className}`}>
+      <div className="fidelity-ring-wrap">
+        <svg
+          className="fidelity-ring"
+          viewBox="0 0 52 52"
+          width="52"
+          height="52"
+          aria-hidden="true"
+        >
+          <circle
+            className="fidelity-ring-track"
+            cx="26"
+            cy="26"
+            r={RADIUS}
+          />
+          <circle
+            className="fidelity-ring-fill"
+            cx="26"
+            cy="26"
+            r={RADIUS}
+            style={{
+              stroke: aktif ? warnaSkor : "var(--border-hairline)",
+              strokeDasharray: KELILING,
+              strokeDashoffset: aktif ? offset : KELILING,
+            }}
+          />
+        </svg>
+        <span
+          className="fidelity-ring-value font-mono tabular-nums"
+          style={{ color: aktif ? warnaSkor : "var(--text-secondary)" }}
+        >
+          {aktif ? nilaiTampil : "—"}
+        </span>
+      </div>
       <span className="fidelity-label">Match score</span>
-      <span
-        className="fidelity-value font-mono tabular-nums"
-        style={{ color: sedangAnimasi || nilaiTampil > 0 ? warnaSkor : "var(--text-secondary)" }}
-      >
-        {sedangAnimasi || nilaiTampil > 0 ? `${nilaiTampil}%` : "—"}
-      </span>
     </div>
   );
 }
