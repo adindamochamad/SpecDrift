@@ -1,0 +1,9 @@
+# Ensure GitHub detects the right languages
+*.py linguist-detectable=true
+*.tsx linguist-detectable=true
+*.ts linguist-detectable=true
+
+# Mark generated/vendored content
+docs/assets/*.png binary
+scripts/generate-*.py linguist-generated=true
+web/public/** linguist-vendored=true

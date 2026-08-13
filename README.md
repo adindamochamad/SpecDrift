@@ -1,12 +1,31 @@
+<div align="center">
+
 # SpecDrift
 
-**The spec fidelity guard for agentic development.**
+### The spec fidelity guard for agentic development.
+
+[![Python 3.11+](https://img.shields.io/badge/python-3.11+-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
+[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
+[![Next.js 15](https://img.shields.io/badge/Next.js_15-000?style=flat-square&logo=next.js&logoColor=white)](https://nextjs.org)
+[![License: MIT](https://img.shields.io/badge/license-MIT-yellow?style=flat-square)](./LICENSE)
+[![Spec Fidelity](https://img.shields.io/badge/spec_fidelity-100%25-00dc82?style=flat-square)](#dogfooding)
+[![Tests](https://img.shields.io/badge/tests-45_passing-00dc82?style=flat-square)](#testing-instructions-for-judges)
+
+<br />
 
 > What happens when your agent ships code that passes every test — but doesn't match the spec you approved?
 
-Built for the [Ready, Spec, Ship Hackathon](https://codingagents.fyi/hackathon/kiro/) sponsored by Kiro.
+**[Live Demo](https://web-flax-xi-10.vercel.app)** · **[Try Locally](#quick-try)** · **[Watch Video](#demo-video)**
+
+<br />
+
+<img src="./docs/assets/kiro-08-demo.png" alt="SpecDrift Demo — side-by-side spec vs code vs drift report" width="680" />
+
+</div>
 
 ---
+
+Built for the [Ready, Spec, Ship Hackathon](https://codingagents.fyi/hackathon/kiro/) sponsored by Kiro.
 
 ## The Problem
 
@@ -24,13 +43,15 @@ SpecDrift closes that gap.
 
 ## What SpecDrift Does
 
+```
+┌─────────────────────────────────────────────────────────────┐
+│  Tests: 12/12 PASS  │  Spec Fidelity: 61%  │  3 CRITICAL  │
+└─────────────────────────────────────────────────────────────┘
+```
+
 1. **Parses** your approved specification (`.kiro/specs/`, markdown requirements)
 2. **Scans** the actual codebase for implementation evidence
 3. **Reports** divergences with a **Spec Fidelity Score** (0–100%)
-
-```
-Tests: 12/12 PASS  |  Spec Fidelity: 61%  |  3 CRITICAL drifts
-```
 
 ---
 
@@ -38,44 +59,66 @@ Tests: 12/12 PASS  |  Spec Fidelity: 61%  |  3 CRITICAL drifts
 
 | | URL |
 |---|---|
-| **Website** | https://web-flax-xi-10.vercel.app |
-| **GitHub** | https://github.com/adindamochamad/SpecDrift |
-| **API (local)** | `http://localhost:8000` — see [API docs](#api-documentation) |
+| 🌐 **Website** | **https://web-flax-xi-10.vercel.app** |
+| 📦 **GitHub** | https://github.com/adindamochamad/SpecDrift |
+| 🔌 **API (local)** | `http://localhost:8000` — see [API docs](#api-documentation) |
 
-The production website includes a built-in fallback to the golden report when the API is not deployed — judges can try the demo without any setup.
+> The production website includes a built-in fallback to the golden report — judges can try the demo without any local setup.
 
-### Quick Try (Local)
+---
+
+## Quick Try
 
 ```bash
 git clone https://github.com/adindamochamad/SpecDrift
 cd SpecDrift
 
-# One-command demo (recommended for judges)
+# ⚡ One-command demo (recommended for judges)
 ./scripts/demo.sh
+```
 
-# Or step-by-step:
+Or step-by-step:
+
+```bash
 cd engine
 python3 -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
-cd ../api && pip install -e ".[dev]"
 
 # Run analysis on sample repo
 specdrift analyze \
   --spec ../samples/approved-spec/requirements.md \
   --repo ../samples/naive-agent-repo
-
-# Start API server
-uvicorn app.main:app --reload --port 8000
-# Open http://localhost:8000/docs for interactive API docs
 ```
 
-**Expected CLI output:**
+<details>
+<summary><strong>Expected output</strong></summary>
 
 ```
-Spec Fidelity: 61%
-Drifts found: 3 critical
-Exit code: 1 (drifts detected)
+============================================================
+  SpecDrift Report — Fidelity: 61%
+============================================================
+  Requirements: 4 checked
+  Drifts found: 3 critical
+
+  ✗ REQ-001 [CRITICAL] Authentication
+    Spec:  JWT token-based auth
+    Code:  Session-based auth detected
+    Files: auth/session.py
+
+  ✗ REQ-002 [CRITICAL] Rate Limiting
+    Spec:  API rate limiting required
+    Code:  No rate limiting implementation found
+    Files: api/routes.py
+
+  ✗ REQ-003 [CRITICAL] Password Storage
+    Spec:  Secure hashing required
+    Code:  Test theater detected — tests pass without real verification
+    Files: tests/test_auth.py
 ```
+
+Exit code: `1` (drifts detected)
+
+</details>
 
 ---
 
@@ -107,23 +150,35 @@ This project was built end-to-end using **Kiro** spec-driven development — a m
 SpecDrift analyzes its own repository against its own spec:
 
 ```bash
-specdrift analyze --self
-# Spec Fidelity: 100% — Requirements: 8/8 matched, 0 drifts
+$ specdrift analyze --self
+
+============================================================
+  SpecDrift Report — Fidelity: 100%
+============================================================
+  Requirements: 8/8 matched
+  Drifts found: 0
+
+  ✓ No drifts detected
 ```
 
 During development, fidelity improved from 87% → 94% → **100%** as drifts were found and fixed — proving the spec-driven loop works.
 
 ### Screenshots & Full Workflow
 
-See [docs/05-KIRO-WORKFLOW.md](./docs/05-KIRO-WORKFLOW.md) for the complete workflow with 11 screenshots in `docs/assets/`.
+See [docs/05-KIRO-WORKFLOW.md](./docs/05-KIRO-WORKFLOW.md) for the complete workflow with 14 screenshots.
+
+<details>
+<summary><strong>Preview: Dogfooding screenshot</strong></summary>
 
 ![Dogfooding — 100% fidelity](./docs/assets/kiro-10-dogfooding.png)
+
+</details>
 
 ---
 
 ## Architecture
 
-![SpecDrift System Architecture](./docs/assets/architecture.png)
+<img src="./docs/assets/architecture.png" alt="SpecDrift System Architecture" width="680" />
 
 | Layer | Tech | Role |
 |-------|------|------|
@@ -145,15 +200,14 @@ When the API server is running locally:
 | **ReDoc** | http://localhost:8000/redoc |
 | **OpenAPI JSON** | http://localhost:8000/openapi.json |
 
-### Example Request
+<details>
+<summary><strong>Example request & response</strong></summary>
 
 ```bash
 curl -X POST http://localhost:8000/analyze \
   -H "Content-Type: application/json" \
   -d '{"sample": "naive-agent"}'
 ```
-
-### Example Response (abbreviated)
 
 ```json
 {
@@ -175,22 +229,30 @@ curl -X POST http://localhost:8000/analyze \
 }
 ```
 
+</details>
+
 ---
 
 ## Project Structure
 
 ```
 SpecDrift/
-├── engine/          # Python CLI + core logic
-├── api/             # FastAPI REST wrapper
-├── web/             # Next.js demo website
-├── samples/         # Demo fixtures (naive agent repo + spec)
-├── .kiro/           # Kiro specs & steering (required by hackathon)
-├── docs/            # Strategy & documentation
+├── engine/              # Python CLI + core logic (parser → scanner → differ)
+│   ├── specdrift/       # Main package
+│   └── tests/           # 37 pytest tests, 92% coverage
+├── api/                 # FastAPI REST wrapper (8 tests)
+│   └── app/
+├── web/                 # Next.js 15 demo website (Three.js hero, live demo panel)
+│   └── components/
+├── samples/             # Demo fixtures
+│   ├── approved-spec/   # requirements.md (4 requirements)
+│   ├── naive-agent-repo/# Deliberately drifted implementation
+│   └── golden-report.json
+├── .kiro/               # Kiro specs, steering & hooks
+├── docs/                # Architecture, workflow, strategy
 └── scripts/
-    ├── demo.sh                      # One-command judge demo
-    ├── cek-produksi.sh              # Production smoke test
-    └── generate-architecture-diagram.py
+    ├── demo.sh          # One-command judge demo
+    └── cek-produksi.sh  # Production smoke test
 ```
 
 ---
@@ -201,7 +263,6 @@ SpecDrift/
 
 - Python 3.11+
 - Node.js 20+ (for web demo only — optional)
-- `curl` (for production checks)
 
 ### One-Command Demo (Recommended)
 
@@ -209,13 +270,13 @@ SpecDrift/
 ./scripts/demo.sh
 ```
 
-Runs engine + API tests, CLI analysis (Mode B), self-analysis (Mode C), and checks production web (Mode A). Takes ~30 seconds on a fresh clone.
+> Runs engine + API tests, CLI analysis, self-analysis, and checks production web.
+> Takes ~30 seconds on a fresh clone.
 
-```bash
-./scripts/cek-produksi.sh   # Production smoke test + PageSpeed
-```
+### Manual Tests
 
-### Test 1: CLI Analysis
+<details>
+<summary><strong>Test 1: CLI Analysis</strong></summary>
 
 ```bash
 cd engine
@@ -231,7 +292,10 @@ specdrift analyze \
 
 **Expected:** JSON with `fidelity_score: 61`, `drifts` array with 3 items, exit code `1`.
 
-### Test 2: Self-Analysis (Dogfooding)
+</details>
+
+<details>
+<summary><strong>Test 2: Self-Analysis (Dogfooding)</strong></summary>
 
 ```bash
 specdrift analyze --self
@@ -239,7 +303,10 @@ specdrift analyze --self
 
 **Expected:** Fidelity score 100%, exit code `0`, 8/8 requirements matched.
 
-### Test 3: Web Demo
+</details>
+
+<details>
+<summary><strong>Test 3: Web Demo</strong></summary>
 
 ```bash
 cd web && npm install && npm run dev
@@ -249,7 +316,10 @@ cd web && npm install && npm run dev
 
 **Expected:** Side-by-side view showing spec vs code vs drift report within 3 seconds. Production URL works without local setup: https://web-flax-xi-10.vercel.app
 
-### Test 4: API
+</details>
+
+<details>
+<summary><strong>Test 4: API</strong></summary>
 
 ```bash
 cd api
@@ -264,11 +334,16 @@ curl -X POST http://localhost:8000/analyze \
   -d '{"sample": "naive-agent"}'
 ```
 
-**Expected:** Health returns `{"status":"ok"}`, analyze returns fidelity 61% in < 500ms. Interactive docs at http://localhost:8000/docs
+**Expected:** Health returns `{"status":"ok"}`, analyze returns fidelity 61% in < 500ms.
+
+</details>
 
 ---
 
 ## Troubleshooting
+
+<details>
+<summary><strong>Common issues & solutions</strong></summary>
 
 | Problem | Solution |
 |---------|----------|
@@ -278,6 +353,8 @@ curl -X POST http://localhost:8000/analyze \
 | Web demo shows loading forever | API not required — production site falls back to golden report. For local API, set `NEXT_PUBLIC_API_URL=http://localhost:8000` |
 | `curl` to API fails | Start server: `cd api && uvicorn app.main:app --reload --port 8000` |
 | Self-analysis < 85% | Run from repo root; ensure `.kiro/specs/specdrift-mvp.md` exists |
+
+</details>
 
 ---
 
@@ -299,7 +376,7 @@ SpecDrift is designed to grow from a local CLI tool into a universal spec-fideli
 
 ## Demo Video
 
-[VIDEO_URL] — *3 minute walkthrough (Day 11)*
+[VIDEO_URL] — *3 minute walkthrough*
 
 ---
 
@@ -309,6 +386,10 @@ MIT
 
 ---
 
-## Author
+<div align="center">
 
-Solo submission — Ready, Spec, Ship Hackathon 2026
+**Solo submission** · Ready, Spec, Ship Hackathon 2026
+
+Built with [Kiro](https://kiro.dev) · Powered by spec-driven development
+
+</div>
