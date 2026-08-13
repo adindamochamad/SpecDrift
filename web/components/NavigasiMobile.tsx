@@ -3,10 +3,10 @@
 import { useState } from "react";
 
 const TAUTAN_NAV = [
+  { href: "#demo", label: "Demo" },
   { href: "#how-it-works", label: "How it works" },
-  { href: "#kiro", label: "Kiro" },
   { href: "https://github.com/adindamochamad/SpecDrift", label: "GitHub", eksternal: true },
-  { href: "#demo", label: "Demo", cta: true },
+  { href: "#demo", label: "Run comparison", cta: true },
 ] as const;
 
 export function NavigasiMobile() {

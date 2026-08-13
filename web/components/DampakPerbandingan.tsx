@@ -1,15 +1,15 @@
 const TANPA_SPECDRIFT = [
-  "Ship on green CI — tests pass, confidence high",
-  "Discover drift in production or during review",
-  "Rollback, hotfix, and explain to stakeholders",
-  "Agent keeps shipping wrong implementations",
+  "You ship because tests are green and everyone feels safe",
+  "Problems show up later — in review, staging, or production",
+  "You scramble to fix, explain, and rebuild trust",
+  "The AI keeps delivering work that misses the brief",
 ] as const;
 
 const DENGAN_SPECDRIFT = [
-  "Fidelity gate before merge — spec vs code checked",
-  "Catch drift pre-ship with evidence and severity",
-  "Fix requirements before they become incidents",
-  "Agent output verified against approved spec",
+  "You check the plan against the code before merging",
+  "Mismatches are caught early, with clear evidence",
+  "You fix the brief before it becomes a fire drill",
+  "What ships is closer to what you actually agreed on",
 ] as const;
 
 export function DampakPerbandingan() {
@@ -17,13 +17,13 @@ export function DampakPerbandingan() {
     <section id="impact" className="section-dampak">
       <div className="section-inner">
         <header className="section-header section-header--asymmetric">
-          <p className="section-eyebrow font-mono">Impact</p>
+          <p className="section-eyebrow font-mono">Why it matters</p>
           <h2 className="font-display text-h2">
-            Green tests don&apos;t mean <em>spec match</em>
+            Passing tests aren&apos;t the same as <em>keeping your word</em>
           </h2>
           <p className="section-desc">
-            SpecDrift closes the gap between &ldquo;all tests pass&rdquo; and
-            &ldquo;matches what we approved.&rdquo;
+            Tests ask &ldquo;does it break?&rdquo; SpecDrift asks &ldquo;is this
+            what we said we&apos;d build?&rdquo;
           </p>
         </header>
 
@@ -37,8 +37,8 @@ export function DampakPerbandingan() {
             <ul className="dampak-lista">
               {TANPA_SPECDRIFT.map((item) => (
                 <li key={item} className="dampak-item dampak-item--negatif">
-                  <span className="dampak-tanda" aria-hidden="true">
-                    ✕
+                  <span className="dampak-tanda font-mono" aria-hidden="true">
+                    −
                   </span>
                   {item}
                 </li>
@@ -59,8 +59,8 @@ export function DampakPerbandingan() {
             <ul className="dampak-lista">
               {DENGAN_SPECDRIFT.map((item) => (
                 <li key={item} className="dampak-item dampak-item--positif">
-                  <span className="dampak-tanda" aria-hidden="true">
-                    ✓
+                  <span className="dampak-tanda font-mono" aria-hidden="true">
+                    +
                   </span>
                   {item}
                 </li>

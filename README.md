@@ -281,6 +281,22 @@ curl -X POST http://localhost:8000/analyze \
 
 ---
 
+## Scalability & Roadmap
+
+SpecDrift is designed to grow from a local CLI tool into a universal spec-fidelity layer for any development workflow.
+
+| Phase | Capability | Impact |
+|-------|-----------|--------|
+| **Now** | Text-based pattern matching | Fast (< 500ms), zero config, no API keys needed |
+| **Near-term** | GitHub Action / CI plugin | Block merges when fidelity drops below threshold |
+| **Mid-term** | AST-based semantic analysis (tree-sitter) | Detect behavioral drift, not just keyword absence |
+| **Long-term** | IDE plugin (VS Code / Kiro extension) | Real-time fidelity feedback as you code |
+| **Long-term** | Multi-language support | Analyze any codebase against any spec format |
+
+**Why this matters:** Every team using spec-driven development — especially with agentic coding tools — needs a fidelity gate between "tests pass" and "spec is satisfied." SpecDrift is that gate. The architecture (engine → API → integrations) is built to scale from solo developers to enterprise CI pipelines without changing the core drift detection logic.
+
+---
+
 ## Demo Video
 
 [VIDEO_URL] — *3 minute walkthrough (Day 11)*

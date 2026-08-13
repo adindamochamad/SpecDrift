@@ -55,7 +55,7 @@ export function PenghitungFidelitas({
 
   return (
     <div className={`fidelity-counter ${className}`}>
-      <span className="fidelity-label">Spec Fidelity</span>
+      <span className="fidelity-label">Match score</span>
       <span
         className="fidelity-value font-mono tabular-nums"
         style={{ color: sedangAnimasi || nilaiTampil > 0 ? warnaSkor : "var(--text-secondary)" }}

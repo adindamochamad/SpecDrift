@@ -6,7 +6,7 @@ export function FooterSitus() {
           Spec<span>Drift</span>
         </span>
         <p className="footer-tagline">
-          The spec fidelity guard for agentic development.
+          Checks whether AI-built code still matches what you approved.
         </p>
       </div>
 
@@ -26,7 +26,7 @@ export function FooterSitus() {
           How it works
         </a>
         <a href="#kiro" className="footer-link">
-          Kiro workflow
+          How we built it
         </a>
       </div>
 

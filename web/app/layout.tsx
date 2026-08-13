@@ -14,9 +14,9 @@ const instrumentSerif = Instrument_Serif({
 });
 
 export const metadata: Metadata = {
-  title: "SpecDrift — Spec fidelity guard for agentic development",
+  title: "SpecDrift — Does your code match the plan?",
   description:
-    "Catch when your agent ships code that passes every test but doesn't match the spec you approved.",
+    "Check whether AI-built code still matches what you approved — even when every test passes.",
 };
 
 export default function RootLayout({

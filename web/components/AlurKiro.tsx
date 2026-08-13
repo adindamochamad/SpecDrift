@@ -2,36 +2,36 @@ import Image from "next/image";
 
 const TAHAP_KIRO = [
   {
-    fase: "Ready",
-    judul: "Spec first",
+    fase: "Plan",
+    judul: "Write the plan first",
     deskripsi:
-      "MVP defined in .kiro/specs/specdrift-mvp.md — requirements, constraints, and acceptance criteria before any code.",
+      "Before writing code, we wrote down exactly what SpecDrift should do — features, rules, and how to know it works.",
     gambar: "/kiro/kiro-02-spec-file.png",
-    alt: "SpecDrift MVP specification file with 10 engine requirements",
+    alt: "Screenshot of the project requirements document",
   },
   {
     fase: "Build",
-    judul: "Kiro implement",
+    judul: "Let Kiro build from the plan",
     deskripsi:
-      "Spec-to-code generates parser, scanner, and differ modules. Iterate with test failures fed back to Kiro.",
+      "Kiro turned that plan into working code — the core engine that reads requirements and compares them to real files.",
     gambar: "/kiro/kiro-04-engine-gen.png",
-    alt: "Kiro spec-to-code generating engine modules from requirements",
+    alt: "Screenshot of code generated from the requirements",
   },
   {
-    fase: "Verify",
-    judul: "SpecDrift check",
+    fase: "Check",
+    judul: "SpecDrift checks itself",
     deskripsi:
-      "Dogfood with --self: analyze SpecDrift against its own spec. Fidelity score proves spec-driven loop works.",
+      "We ran SpecDrift on its own project. It scored 100% — proof that the plan and the product stayed aligned.",
     gambar: "/kiro/kiro-06-dogfood.png",
-    alt: "Terminal output showing specdrift analyze --self with 100% fidelity",
+    alt: "Screenshot showing SpecDrift scoring itself at 100% match",
   },
   {
     fase: "Ship",
-    judul: "Ship with confidence",
+    judul: "Ship with proof",
     deskripsi:
-      "Demo panel, CLI, and API — all verified against approved requirements. Ready for hackathon judges.",
+      "The demo, command-line tool, and API all match the original plan — ready to show judges and teammates.",
     gambar: "/kiro/kiro-08-demo.png",
-    alt: "Side-by-side demo showing spec, code, and drift report at 61% fidelity",
+    alt: "Screenshot of the live demo comparing plan, code, and results",
   },
 ] as const;
 
@@ -42,11 +42,11 @@ export function AlurKiro() {
         <header className="section-header">
           <p className="section-eyebrow font-mono">Built with Kiro</p>
           <h2 className="font-display text-h2">
-            Spec-driven <em>loop</em>
+            Plan first, <em>then</em> build
           </h2>
           <p className="section-desc">
-            Ready → Spec → Ship — SpecDrift is the meta-manifestation of Kiro
-            workflow: we verify our own spec fidelity.
+            SpecDrift was built the way it teaches: write the plan, build to the
+            plan, then verify nothing drifted along the way.
           </p>
         </header>
 

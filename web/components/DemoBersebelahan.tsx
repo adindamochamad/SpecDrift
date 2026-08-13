@@ -5,38 +5,40 @@ import { useCallback, useState } from "react";
 import { PenghitungFidelitas } from "@/components/PenghitungFidelitas";
 import { KodeTerhighlight } from "@/components/KodeTerhighlight";
 import { jalankanAnalisis } from "@/lib/api";
-import { ESTIMASI_TES, KONTEN_KODE, KONTEN_SPEC } from "@/lib/data-demo";
+import { KONTEN_KODE, KONTEN_SPEC } from "@/lib/data-demo";
 import type { DriftItem, LaporanAnalisis, StatusAnalisis } from "@/lib/types";
 
 const DRIFT_STATIS: DriftItem[] = [
   {
     requirement_id: "REQ-001",
     severity: "critical",
-    spec_mengatakan: "JWT with refresh tokens",
-    kode_menunjukkan: "session-based auth in auth/session.py",
+    spec_mengatakan: "Secure token-based login",
+    kode_menunjukkan: "Old-style session login was used instead",
     confidence: 0.92,
     berkas_terkait: ["auth/session.py"],
   },
   {
     requirement_id: "REQ-002",
     severity: "critical",
-    spec_mengatakan: "Rate limit 100/min, return 429",
-    kode_menunjukkan: "No rate limiting implementation found",
+    spec_mengatakan: "Limit how often users can call the API",
+    kode_menunjukkan: "No rate limiting found in the code",
     confidence: 0.88,
     berkas_terkait: ["api/routes.py"],
   },
   {
     requirement_id: "REQ-003",
     severity: "critical",
-    spec_mengatakan: "bcrypt cost ≥ 12",
-    kode_menunjukkan: "Test uses assert True without bcrypt verification",
+    spec_mengatakan: "Passwords must be stored securely",
+    kode_menunjukkan: "Tests look real but don't actually check security",
     confidence: 0.85,
     berkas_terkait: ["tests/test_auth.py"],
   },
 ];
 
 function labelSeverity(severity: string): string {
-  return severity.toUpperCase();
+  if (severity === "critical") return "Serious";
+  if (severity === "warning") return "Warning";
+  return "Note";
 }
 
 function kelasSeverity(severity: string): string {
@@ -94,7 +96,12 @@ function PanelKode({
   );
 }
 
-export function DemoBersebelahan() {
+interface PropsDemoBersebelahan {
+  /** Demo sebagai centerpiece — langsung di bawah hero */
+  utama?: boolean;
+}
+
+export function DemoBersebelahan({ utama = false }: PropsDemoBersebelahan) {
   const [status, setStatus] = useState<StatusAnalisis>("idle");
   const [laporan, setLaporan] = useState<LaporanAnalisis | null>(null);
   const [pesanError, setPesanError] = useState<string | null>(null);
@@ -131,21 +138,27 @@ export function DemoBersebelahan() {
     } catch (err) {
       setStatus("gagal");
       setPesanError(
-        err instanceof Error ? err.message : "Analisis gagal dijalankan",
+        err instanceof Error ? err.message : "Comparison failed — please try again",
       );
     }
   }, []);
 
   return (
-    <section id="demo" className="demo-section demo-section--crosshair">
-      <div className="demo-header">
-        <h2 className="font-display text-h2">
-          Live <em>side-by-side</em> demo
-        </h2>
-        <p className="demo-desc">
-          Approved spec · agent output · drift report — satu layar, tanpa upload.
-        </p>
-      </div>
+    <section
+      id="demo"
+      className={`demo-section demo-section--crosshair ${utama ? "demo-section--utama" : ""}`}
+    >
+      {!utama && (
+        <div className="demo-header">
+          <h2 className="font-display text-h2">
+            See the <em>comparison</em> live
+          </h2>
+          <p className="demo-desc">
+            Your approved plan on the left, what the AI built in the middle, and
+            what doesn&apos;t match on the right — no upload needed.
+          </p>
+        </div>
+      )}
 
       <div className="demo-window">
         <header className="demo-window-bar" aria-hidden="true">
@@ -155,25 +168,25 @@ export function DemoBersebelahan() {
             <span className="chrome-dot chrome-dot--hijau" />
           </div>
           <span className="demo-window-title font-mono">
-            specdrift — naive-agent analysis
+            SpecDrift — sample comparison
           </span>
         </header>
 
         <div className="demo-grid">
         <PanelKode
-          judul="Approved Spec"
-          subjudul="samples/approved-spec/requirements.md"
+          judul="Your approved plan"
+          subjudul="What you agreed to build"
           konten={KONTEN_SPEC}
           bahasa="markdown"
         />
 
         <PanelKode
-          judul="Agent Output"
-          subjudul="samples/naive-agent-repo"
+          judul="What was built"
+          subjudul="What the AI actually wrote"
           konten={KONTEN_KODE}
           bahasa="python"
           sedangScan={status === "memuat"}
-          badge={`Tests: ${ESTIMASI_TES}`}
+          badge="Tests: all pass"
           kelasBadge="badge-pass"
         />
 
@@ -185,11 +198,11 @@ export function DemoBersebelahan() {
               <span className="chrome-dot chrome-dot--hijau" />
             </div>
             <div className="panel-header-konten">
-              <h3 className="panel-title">SpecDrift Report</h3>
+              <h3 className="panel-title">Comparison result</h3>
               <p className="panel-subtitle">
                 {laporan
-                  ? `${laporan.duration_ms}ms · ${laporan.metode}`
-                  : "Klik Run untuk analisis live"}
+                  ? `Checked in ${laporan.duration_ms}ms`
+                  : "Click Run to compare plan vs code"}
               </p>
             </div>
             <PenghitungFidelitas
@@ -211,7 +224,7 @@ export function DemoBersebelahan() {
                   <li key={drift.requirement_id} className="drift-item muted">
                     <span className="drift-id">{drift.requirement_id}</span>
                     <span className="drift-severity drift-critical">
-                      CRITICAL
+                      Serious
                     </span>
                     <p className="drift-detail opacity-40">
                       {drift.spec_mengatakan}
@@ -240,18 +253,18 @@ export function DemoBersebelahan() {
                         {labelSeverity(drift.severity)}
                       </span>
                       <span className="drift-confidence font-mono">
-                        {(drift.confidence * 100).toFixed(0)}%
+                        {(drift.confidence * 100).toFixed(0)}% sure
                       </span>
                     </div>
                     <p className="drift-detail">
-                      <strong>Spec:</strong> {drift.spec_mengatakan}
+                      <strong>You asked for:</strong> {drift.spec_mengatakan}
                     </p>
                     <p className="drift-detail">
-                      <strong>Code:</strong> {drift.kode_menunjukkan}
+                      <strong>You got:</strong> {drift.kode_menunjukkan}
                     </p>
                     {drift.berkas_terkait.length > 0 && (
                       <p className="drift-files font-mono">
-                        {drift.berkas_terkait.join(", ")}
+                        Found in: {drift.berkas_terkait.join(", ")}
                       </p>
                     )}
                   </li>
@@ -261,7 +274,7 @@ export function DemoBersebelahan() {
 
             {status === "selesai" && (
               <p className="banner-ship">
-                Tests: {ESTIMASI_TES} — Would you ship this?
+                All tests passed — would you still ship this?
               </p>
             )}
           </div>
@@ -279,15 +292,15 @@ export function DemoBersebelahan() {
           {status === "memuat" ? (
             <>
               <span className="btn-spinner" aria-hidden="true" />
-              Scanning…
+              Checking…
             </>
           ) : (
-            "▶ Run SpecDrift"
+            "▶ Run comparison"
           )}
         </button>
         {laporan && (
           <span className="demo-meta font-mono">
-            {laporan.requirements_matched}/{laporan.requirements_checked}{" "}
+            {laporan.requirements_matched} of {laporan.requirements_checked}{" "}
             requirements matched
           </span>
         )}

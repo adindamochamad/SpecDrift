@@ -2,15 +2,14 @@ import Link from "next/link";
 
 import { AlurKiro } from "@/components/AlurKiro";
 import { BagianHero } from "@/components/BagianHero";
-import { CaraKerja } from "@/components/CaraKerja";
 import { DampakPerbandingan } from "@/components/DampakPerbandingan";
 import { DemoBersebelahan } from "@/components/DemoBersebelahan";
 import { FooterSitus } from "@/components/FooterSitus";
 import { KomponenMuncul } from "@/components/KomponenMuncul";
 import { NavigasiMobile } from "@/components/NavigasiMobile";
+import { PenjelasanSingkat } from "@/components/PenjelasanSingkat";
 import { PenunjukSilang } from "@/components/PenunjukSilang";
-import { PitaKepercayaan } from "@/components/PitaKepercayaan";
-import { PitaMasalah } from "@/components/PitaMasalah";
+import { PitaKonteks } from "@/components/PitaKonteks";
 
 export default function Home() {
   return (
@@ -22,11 +21,11 @@ export default function Home() {
           Spec<span>Drift</span>
         </Link>
         <nav className="nav-links">
+          <a href="#demo" className="nav-link-desktop">
+            Demo
+          </a>
           <a href="#how-it-works" className="nav-link-desktop">
             How it works
-          </a>
-          <a href="#kiro" className="nav-link-desktop">
-            Kiro
           </a>
           <a
             href="https://github.com/adindamochamad/SpecDrift"
@@ -36,7 +35,7 @@ export default function Home() {
             GitHub
           </a>
           <a href="#demo" className="nav-cta">
-            Demo
+            Run comparison
           </a>
         </nav>
         <NavigasiMobile />
@@ -45,24 +44,22 @@ export default function Home() {
       <PenunjukSilang idTarget="demo" />
 
       <main>
-        <BagianHero />
-        <PitaKepercayaan />
-        <PitaMasalah />
+        <BagianHero ringkas />
 
-        <KomponenMuncul>
-          <DemoBersebelahan />
+        <PitaKonteks />
+
+        <DemoBersebelahan utama />
+
+        <KomponenMuncul penundaanMs={60}>
+          <PenjelasanSingkat />
         </KomponenMuncul>
 
-        <KomponenMuncul penundaanMs={80}>
-          <CaraKerja />
-        </KomponenMuncul>
-
-        <KomponenMuncul penundaanMs={120}>
-          <AlurKiro />
-        </KomponenMuncul>
-
-        <KomponenMuncul penundaanMs={160}>
+        <KomponenMuncul penundaanMs={100}>
           <DampakPerbandingan />
+        </KomponenMuncul>
+
+        <KomponenMuncul penundaanMs={140}>
+          <AlurKiro />
         </KomponenMuncul>
       </main>
 
