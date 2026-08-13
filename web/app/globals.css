@@ -328,7 +328,11 @@ body {
 
 .section-header h2 em {
   font-style: italic;
-  color: var(--accent-red);
+  background: linear-gradient(100deg, var(--accent-red), var(--accent-amber));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
 }
 
 .section-desc {
@@ -356,15 +360,28 @@ body {
   background-image:
     radial-gradient(
       ellipse 50% 60% at 78% 30%,
-      rgba(196, 165, 116, 0.08),
+      rgba(196, 165, 116, 0.14),
       transparent 70%
     ),
     radial-gradient(
       ellipse 40% 50% at 15% 80%,
-      rgba(255, 69, 58, 0.06),
+      rgba(255, 69, 58, 0.1),
       transparent 70%
     );
   z-index: 0;
+  animation: hero-glow-pulse 9s ease-in-out infinite;
+}
+
+@keyframes hero-glow-pulse {
+  0%,
+  100% {
+    opacity: 0.7;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.08);
+  }
 }
 
 .hero--ringkas::after {
@@ -390,9 +407,9 @@ body {
 }
 
 .hero--ringkas .hero-headline {
-  font-size: clamp(2.25rem, 6.5vw, 4rem);
-  max-width: 14ch;
-  margin-bottom: 1rem;
+  font-size: clamp(2.75rem, 8vw, 5.25rem);
+  max-width: 15ch;
+  margin-bottom: 1.25rem;
 }
 
 .hero--ringkas .hero-sub {
@@ -740,6 +757,41 @@ body {
   text-wrap: balance;
 }
 
+/* Kata penekanan — gradient panas (merah→amber) yang bergerak + glow */
+.hero-headline em {
+  font-style: italic;
+  background: linear-gradient(
+    100deg,
+    var(--accent-red) 0%,
+    #ff7a45 35%,
+    var(--accent-amber) 70%,
+    var(--accent-red) 100%
+  );
+  background-size: 220% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  animation: teks-gradient 5s ease-in-out infinite;
+  filter: drop-shadow(0 0 18px rgba(255, 69, 58, 0.25));
+}
+
+@keyframes teks-gradient {
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-headline em {
+    animation: none;
+  }
+}
+
 /* Hero entrance — staggered fade-up */
 .hero-masuk {
   opacity: 0;
@@ -768,11 +820,6 @@ body {
     animation: none;
     transition: none;
   }
-}
-
-.hero-headline em {
-  font-style: italic;
-  color: var(--accent-red);
 }
 
 .hero-sub {
@@ -1032,9 +1079,40 @@ body {
   border-radius: var(--radius-soft);
   background: var(--surface-1);
   overflow: hidden;
+  position: relative;
   box-shadow:
     0 0 0 1px rgba(255, 255, 255, 0.03),
     0 24px 80px rgba(0, 0, 0, 0.45);
+}
+
+/* Accent border atas — gradient bergerak spec(hijau)→drift(merah) */
+.demo-window::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    var(--accent-green) 0%,
+    var(--accent-amber) 45%,
+    var(--accent-red) 70%,
+    var(--accent-red) 100%
+  );
+  background-size: 200% 100%;
+  animation: demo-accent-sweep 6s ease-in-out infinite;
+  z-index: 3;
+}
+
+@keyframes demo-accent-sweep {
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
 }
 
 /* Result panel — highlight halus saat analisis selesai */
@@ -1091,7 +1169,11 @@ body {
 
 .demo-header em {
   font-style: italic;
-  color: var(--accent-red);
+  background: linear-gradient(100deg, var(--accent-red), var(--accent-amber));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
 }
 
 .demo-desc {
@@ -1436,8 +1518,8 @@ body {
 /* Ring gauge — visual skor fidelitas */
 .fidelity-ring-wrap {
   position: relative;
-  width: 52px;
-  height: 52px;
+  width: 60px;
+  height: 60px;
 }
 
 .fidelity-ring {
@@ -1458,7 +1540,7 @@ body {
   transition:
     stroke-dashoffset 0.9s var(--ease-out-expo),
     stroke var(--duration-med);
-  filter: drop-shadow(0 0 4px currentColor);
+  filter: drop-shadow(0 0 5px currentColor);
 }
 
 .fidelity-ring-value {
@@ -1467,7 +1549,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.0625rem;
+  font-size: 1.1875rem;
   font-weight: 700;
   line-height: 1;
   transition: color var(--duration-med);

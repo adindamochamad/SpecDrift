@@ -68,8 +68,8 @@ export function PenghitungFidelitas({
         <svg
           className="fidelity-ring"
           viewBox="0 0 52 52"
-          width="52"
-          height="52"
+          width="100%"
+          height="100%"
           aria-hidden="true"
         >
           <circle
